@@ -1,6 +1,151 @@
 {
-  "timestamp": "2026-12-02 09:49:42",
+  "timestamp": "2026-12-03 14:11:42",
   "entries": [
+    {
+      "title": "SIRIUS Annual Conference strengthens global cooperation and launches new platform",
+      "title_detail": {
+        "type": "text/plain",
+        "language": "en",
+        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
+        "value": "SIRIUS Annual Conference strengthens global cooperation and launches new platform"
+      },
+      "links": [
+        {
+          "rel": "alternate",
+          "type": "text/html",
+          "href": "https://www.eurojust.europa.eu/news/sirius-annual-conference-strengthens-global-cooperation-and-launches-new-platform"
+        }
+      ],
+      "link": "https://www.eurojust.europa.eu/news/sirius-annual-conference-strengthens-global-cooperation-and-launches-new-platform",
+      "field_list_image": "https://www.eurojust.europa.eu/sites/default/files/assets/images/20261201-sirius-conference-3-2.jpg",
+      "field_list_image_1": "SIRIUS Global Platform was launched by Eurojust President Michael Schmid and Deputy Executive Director of Europol, Jean-Philippe Lecouffe",
+      "summary": "The eighth SIRIUS Annual Conference connected 50 representatives from authorities worldwide, alongside 18 service providers. The two-day conference provided a unique platform for dialogue to explore the latest legal frameworks for lawful access to electronic evidence. The new SIRIUS Global Platform was launched by Eurojust President Michael Schmid and Deputy Executive Director of Europol, Jean-Philippe Lecouffe.",
+      "summary_detail": {
+        "type": "text/html",
+        "language": "en",
+        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
+        "value": "The eighth SIRIUS Annual Conference connected 50 representatives from authorities worldwide, alongside 18 service providers. The two-day conference provided a unique platform for dialogue to explore the latest legal frameworks for lawful access to electronic evidence. The new SIRIUS Global Platform was launched by Eurojust President Michael Schmid and Deputy Executive Director of Europol, Jean-Philippe Lecouffe."
+      },
+      "content": [
+        {
+          "type": "application/xhtml+xml",
+          "language": "en",
+          "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
+          "value": "The SIRIUS project, co-implemented by Eurojust and Europol fosters cooperation between EU and non-EU countries and services providers in the field of electronic evidence. Due to the expanded geographical scope of the project, representatives from judicial authorities and law enforcement from Latin America, Asia, Africa and the Western Balkans were invited to the project\u2019s annual conference.The new SIRIUS Global Platform is a restricted space designed to share project resources and facilitate engagement and cooperation with SIRIUS stakeholders worldwide.During the conference, participants\u2026"
+        }
+      ],
+      "published": "Wed, 02 Dec 2026 13:00:00 +0100",
+      "published_parsed": [
+        2026,
+        12,
+        2,
+        12,
+        0,
+        0,
+        2,
+        336,
+        0
+      ],
+      "id": "4a45daee-866e-4f6a-af63-3af26dbe746a",
+      "guidislink": false,
+      "tags": [
+        {
+          "term": "Sirius",
+          "scheme": "Projects",
+          "label": null
+        }
+      ]
+    },
+    {
+      "title": "Authorities target EUR 153 million VAT fraud scheme: 19 arrests",
+      "title_detail": {
+        "type": "text/plain",
+        "language": "en",
+        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
+        "value": "Authorities target EUR 153 million VAT fraud scheme: 19 arrests"
+      },
+      "links": [
+        {
+          "rel": "alternate",
+          "type": "text/html",
+          "href": "https://www.eurojust.europa.eu/news/authorities-target-eur-153-million-vat-fraud-scheme-19-arrests"
+        }
+      ],
+      "link": "https://www.eurojust.europa.eu/news/authorities-target-eur-153-million-vat-fraud-scheme-19-arrests",
+      "field_list_image": "https://www.eurojust.europa.eu/sites/default/files/assets/images/pr-2026-11-12.png",
+      "field_list_image_1": "handcuffs and money",
+      "summary": "A major criminal network is suspected of setting up a fraud scheme to evade EUR 153 million in VAT on the sale of fuel. Through cooperation coordinated by Eurojust and Europol, Spanish, Bulgarian, Italian and Maltese authorities worked together to stop the network in its tracks. The coordinated action day led to the arrest of 19 suspects in 3 countries.",
+      "summary_detail": {
+        "type": "text/html",
+        "language": "en",
+        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
+        "value": "A major criminal network is suspected of setting up a fraud scheme to evade EUR 153 million in VAT on the sale of fuel. Through cooperation coordinated by Eurojust and Europol, Spanish, Bulgarian, Italian and Maltese authorities worked together to stop the network in its tracks. The coordinated action day led to the arrest of 19 suspects in 3 countries."
+      },
+      "content": [
+        {
+          "type": "application/xhtml+xml",
+          "language": "en",
+          "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
+          "value": "The group allegedly started operating in 2021, establishing a complex web of companies to systematically evade VAT payments on fuel transactions. By artificially shifting tax liabilities to intermediary companies, the network kept large sums that should have been paid to the Spanish tax authorities. Their illicit proceeds were channelled into the bank accounts of companies outside the EU, making them harder to trace and recover. Authorities estimate that around EUR 50 million was laundered.To enable judicial cooperation, Eurojust organised several coordination meetings with authorities from\u2026"
+        }
+      ],
+      "published": "Wed, 02 Dec 2026 13:00:00 +0100",
+      "published_parsed": [
+        2026,
+        12,
+        2,
+        12,
+        0,
+        0,
+        2,
+        336,
+        0
+      ],
+      "id": "333fe2a9-8c84-46ef-b7ca-f31ee63abf4a",
+      "guidislink": false,
+      "tags": [
+        {
+          "term": "Economic crimes",
+          "scheme": "Crime type",
+          "label": null
+        },
+        {
+          "term": "Fraud",
+          "scheme": "Crime type",
+          "label": null
+        },
+        {
+          "term": "Coordination meeting",
+          "scheme": "Eurojust Tools",
+          "label": null
+        },
+        {
+          "term": "Bulgaria",
+          "scheme": "Member State",
+          "label": null
+        },
+        {
+          "term": "Italy",
+          "scheme": "Member State",
+          "label": null
+        },
+        {
+          "term": "Malta",
+          "scheme": "Member State",
+          "label": null
+        },
+        {
+          "term": "Spain",
+          "scheme": "Member State",
+          "label": null
+        },
+        {
+          "term": "Europol",
+          "scheme": "Partner",
+          "label": null
+        }
+      ]
+    },
     {
       "title": "Third edition of WBCJ Winter Academy on judicial cooperation tackles environmental crime",
       "title_detail": {
@@ -1525,81 +1670,6 @@
       ]
     },
     {
-      "title": "OCG brought to justice in complex murder and kidnapping case supported by Eurojust",
-      "title_detail": {
-        "type": "text/plain",
-        "language": "en",
-        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
-        "value": "OCG brought to justice in complex murder and kidnapping case supported by Eurojust"
-      },
-      "links": [
-        {
-          "rel": "alternate",
-          "type": "text/html",
-          "href": "https://www.eurojust.europa.eu/news/ocg-brought-justice-complex-murder-and-kidnapping-case-supported-eurojust"
-        }
-      ],
-      "link": "https://www.eurojust.europa.eu/news/ocg-brought-justice-complex-murder-and-kidnapping-case-supported-eurojust",
-      "field_list_image": "https://www.eurojust.europa.eu/sites/default/files/assets/images/arrested.jpg",
-      "field_list_image_1": "handcuffed individual",
-      "summary": "An organised criminal group has been sentenced to a combined total of more than 100 years imprisonment in the United Kingdom for their roles in the kidnapping and killing of a Polish national in a case involving extensive cross-border cooperation. Eurojust supported the investigation through a joint investigation team between the UK and Polish authorities.",
-      "summary_detail": {
-        "type": "text/html",
-        "language": "en",
-        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
-        "value": "An organised criminal group has been sentenced to a combined total of more than 100 years imprisonment in the United Kingdom for their roles in the kidnapping and killing of a Polish national in a case involving extensive cross-border cooperation. Eurojust supported the investigation through a joint investigation team between the UK and Polish authorities."
-      },
-      "content": [
-        {
-          "type": "application/xhtml+xml",
-          "language": "en",
-          "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
-          "value": "In March 2019, the criminal group believing that the victim was responsible for the loss of a large illegal cigarette shipment, abducted the victim from his home in the UK. To carry out the kidnapping, the perpetrators posed as Interpol officers executing a European Arrest Warrant, enabling them to gain control of the victim before taking him to a separate location.He was then subjected to a sustained violent assault before being abandoned. The victim was able to reach a property nearby and get medical treatment, but died from his injuries two months later.After the assault, two of the\u2026"
-        }
-      ],
-      "published": "Mon, 12 Oct 2026 14:00:00 +0200",
-      "published_parsed": [
-        2026,
-        10,
-        12,
-        12,
-        0,
-        0,
-        0,
-        285,
-        0
-      ],
-      "id": "ec51e576-79cc-4620-8261-86f7d7ef6f2b",
-      "guidislink": false,
-      "tags": [
-        {
-          "term": "Organised crime",
-          "scheme": "Crime type",
-          "label": null
-        },
-        {
-          "term": "Joint investigation teams",
-          "scheme": "Judicial cooperation",
-          "label": null
-        },
-        {
-          "term": "Justice Done",
-          "scheme": "Judicial cooperation",
-          "label": null
-        },
-        {
-          "term": "Poland",
-          "scheme": "Member State",
-          "label": null
-        },
-        {
-          "term": "United Kingdom",
-          "scheme": "Third states",
-          "label": null
-        }
-      ]
-    },
-    {
       "title": "WBCJ and SIRIUS projects hold joint workshop on access to electronic evidence in the Western Balkans",
       "title_detail": {
         "type": "text/plain",
@@ -1665,55 +1735,55 @@
       ]
     },
     {
-      "title": "Thirteen convicted for migrant smuggling operation that led to 31 deaths in English Channel",
+      "title": "OCG brought to justice in complex murder and kidnapping case supported by Eurojust",
       "title_detail": {
         "type": "text/plain",
         "language": "en",
         "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
-        "value": "Thirteen convicted for migrant smuggling operation that led to 31 deaths in English Channel"
+        "value": "OCG brought to justice in complex murder and kidnapping case supported by Eurojust"
       },
       "links": [
         {
           "rel": "alternate",
           "type": "text/html",
-          "href": "https://www.eurojust.europa.eu/news/thirteen-convicted-migrant-smuggling-operation-led-31-deaths-english-channel"
+          "href": "https://www.eurojust.europa.eu/news/ocg-brought-justice-complex-murder-and-kidnapping-case-supported-eurojust"
         }
       ],
-      "link": "https://www.eurojust.europa.eu/news/thirteen-convicted-migrant-smuggling-operation-led-31-deaths-english-channel",
-      "field_list_image": "https://www.eurojust.europa.eu/sites/default/files/assets/images/beach-life-jacket.jpg",
-      "field_list_image_1": "beach",
-      "summary": "Thirteen members of a migrant smuggling network have been convicted in France for their involvement in a deadly attempt to cross the English Channel in November 2021, which led to the deaths of 31 people. Prison sentences of up to 10 years were imposed. Eurojust supported the investigation by setting up a joint investigation team (JIT) between the French and UK authorities and hosting several coordination meetings at the Agency.",
+      "link": "https://www.eurojust.europa.eu/news/ocg-brought-justice-complex-murder-and-kidnapping-case-supported-eurojust",
+      "field_list_image": "https://www.eurojust.europa.eu/sites/default/files/assets/images/arrested.jpg",
+      "field_list_image_1": "handcuffed individual",
+      "summary": "An organised criminal group has been sentenced to a combined total of more than 100 years imprisonment in the United Kingdom for their roles in the kidnapping and killing of a Polish national in a case involving extensive cross-border cooperation. Eurojust supported the investigation through a joint investigation team between the UK and Polish authorities.",
       "summary_detail": {
         "type": "text/html",
         "language": "en",
         "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
-        "value": "Thirteen members of a migrant smuggling network have been convicted in France for their involvement in a deadly attempt to cross the English Channel in November 2021, which led to the deaths of 31 people. Prison sentences of up to 10 years were imposed. Eurojust supported the investigation by setting up a joint investigation team (JIT) between the French and UK authorities and hosting several coordination meetings at the Agency."
+        "value": "An organised criminal group has been sentenced to a combined total of more than 100 years imprisonment in the United Kingdom for their roles in the kidnapping and killing of a Polish national in a case involving extensive cross-border cooperation. Eurojust supported the investigation through a joint investigation team between the UK and Polish authorities."
       },
       "content": [
         {
           "type": "application/xhtml+xml",
           "language": "en",
           "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
-          "value": "Thirty-three migrants were on board the overcrowded small boat when it sank in the English Channel during the night of 23 to 24 November 2021 while attempting to reach the United Kingdom. Twenty-seven people were confirmed to have drowned, while four others remain missing. Only two people survived.The investigation uncovered two structured migrant smuggling networks which worked together to organise the crossing. The smugglers were involved at different stages of the operation, including procuring and launching the boat, recruiting migrants, transporting them to the departure point and\u2026"
+          "value": "In March 2019, the criminal group believing that the victim was responsible for the loss of a large illegal cigarette shipment, abducted the victim from his home in the UK. To carry out the kidnapping, the perpetrators posed as Interpol officers executing a European Arrest Warrant, enabling them to gain control of the victim before taking him to a separate location.He was then subjected to a sustained violent assault before being abandoned. The victim was able to reach a property nearby and get medical treatment, but died from his injuries two months later.After the assault, two of the\u2026"
         }
       ],
-      "published": "Fri, 09 Oct 2026 14:00:00 +0200",
+      "published": "Mon, 12 Oct 2026 14:00:00 +0200",
       "published_parsed": [
         2026,
         10,
-        9,
+        12,
         12,
         0,
         0,
-        4,
-        282,
+        0,
+        285,
         0
       ],
-      "id": "1f159d89-c880-411f-a19b-65ec4b704090",
+      "id": "ec51e576-79cc-4620-8261-86f7d7ef6f2b",
       "guidislink": false,
       "tags": [
         {
-          "term": "Migrant smuggling",
+          "term": "Organised crime",
           "scheme": "Crime type",
           "label": null
         },
@@ -1728,7 +1798,7 @@
           "label": null
         },
         {
-          "term": "France",
+          "term": "Poland",
           "scheme": "Member State",
           "label": null
         },
@@ -1855,6 +1925,81 @@
         {
           "term": "Money laundering",
           "scheme": "Crime type",
+          "label": null
+        }
+      ]
+    },
+    {
+      "title": "Thirteen convicted for migrant smuggling operation that led to 31 deaths in English Channel",
+      "title_detail": {
+        "type": "text/plain",
+        "language": "en",
+        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
+        "value": "Thirteen convicted for migrant smuggling operation that led to 31 deaths in English Channel"
+      },
+      "links": [
+        {
+          "rel": "alternate",
+          "type": "text/html",
+          "href": "https://www.eurojust.europa.eu/news/thirteen-convicted-migrant-smuggling-operation-led-31-deaths-english-channel"
+        }
+      ],
+      "link": "https://www.eurojust.europa.eu/news/thirteen-convicted-migrant-smuggling-operation-led-31-deaths-english-channel",
+      "field_list_image": "https://www.eurojust.europa.eu/sites/default/files/assets/images/beach-life-jacket.jpg",
+      "field_list_image_1": "beach",
+      "summary": "Thirteen members of a migrant smuggling network have been convicted in France for their involvement in a deadly attempt to cross the English Channel in November 2021, which led to the deaths of 31 people. Prison sentences of up to 10 years were imposed. Eurojust supported the investigation by setting up a joint investigation team (JIT) between the French and UK authorities and hosting several coordination meetings at the Agency.",
+      "summary_detail": {
+        "type": "text/html",
+        "language": "en",
+        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
+        "value": "Thirteen members of a migrant smuggling network have been convicted in France for their involvement in a deadly attempt to cross the English Channel in November 2021, which led to the deaths of 31 people. Prison sentences of up to 10 years were imposed. Eurojust supported the investigation by setting up a joint investigation team (JIT) between the French and UK authorities and hosting several coordination meetings at the Agency."
+      },
+      "content": [
+        {
+          "type": "application/xhtml+xml",
+          "language": "en",
+          "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
+          "value": "Thirty-three migrants were on board the overcrowded small boat when it sank in the English Channel during the night of 23 to 24 November 2021 while attempting to reach the United Kingdom. Twenty-seven people were confirmed to have drowned, while four others remain missing. Only two people survived.The investigation uncovered two structured migrant smuggling networks which worked together to organise the crossing. The smugglers were involved at different stages of the operation, including procuring and launching the boat, recruiting migrants, transporting them to the departure point and\u2026"
+        }
+      ],
+      "published": "Fri, 09 Oct 2026 14:00:00 +0200",
+      "published_parsed": [
+        2026,
+        10,
+        9,
+        12,
+        0,
+        0,
+        4,
+        282,
+        0
+      ],
+      "id": "1f159d89-c880-411f-a19b-65ec4b704090",
+      "guidislink": false,
+      "tags": [
+        {
+          "term": "Migrant smuggling",
+          "scheme": "Crime type",
+          "label": null
+        },
+        {
+          "term": "Joint investigation teams",
+          "scheme": "Judicial cooperation",
+          "label": null
+        },
+        {
+          "term": "Justice Done",
+          "scheme": "Judicial cooperation",
+          "label": null
+        },
+        {
+          "term": "France",
+          "scheme": "Member State",
+          "label": null
+        },
+        {
+          "term": "United Kingdom",
+          "scheme": "Third states",
           "label": null
         }
       ]
@@ -3300,136 +3445,6 @@
         {
           "term": "Czech Republic",
           "scheme": "Member State",
-          "label": null
-        }
-      ]
-    },
-    {
-      "title": "New Liaison Prosecutor for Moldova: Alexandru Cladco",
-      "title_detail": {
-        "type": "text/plain",
-        "language": "en",
-        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
-        "value": "New Liaison Prosecutor for Moldova: Alexandru Cladco"
-      },
-      "links": [
-        {
-          "rel": "alternate",
-          "type": "text/html",
-          "href": "https://www.eurojust.europa.eu/news/new-liaison-prosecutor-moldova-alexandru-cladco"
-        }
-      ],
-      "link": "https://www.eurojust.europa.eu/news/new-liaison-prosecutor-moldova-alexandru-cladco",
-      "field_list_image": "https://www.eurojust.europa.eu/sites/default/files/assets/images/mr-alexandru-cladco-if.png",
-      "field_list_image_1": "Mr Alexandru Cladco",
-      "summary": "Mr Alexandru Cladco has been appointed as the new Liaison Prosecutor for the Republic of Moldova at Eurojust, the European Union Agency for Criminal Justice Cooperation. He has been seconded to Eurojust from the General Prosecutor\u2019s Office of the Republic of Moldova for a five-year term, in accordance with the 2025 legal provisions on the status of liaison prosecutors at Eurojust.",
-      "summary_detail": {
-        "type": "text/html",
-        "language": "en",
-        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
-        "value": "Mr Alexandru Cladco has been appointed as the new Liaison Prosecutor for the Republic of Moldova at Eurojust, the European Union Agency for Criminal Justice Cooperation. He has been seconded to Eurojust from the General Prosecutor\u2019s Office of the Republic of Moldova for a five-year term, in accordance with the 2025 legal provisions on the status of liaison prosecutors at Eurojust."
-      },
-      "content": [
-        {
-          "type": "application/xhtml+xml",
-          "language": "en",
-          "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
-          "value": "Having joined the Agency in July 2026, Mr Cladco will help foster effective cooperation between the Moldovan authorities and their international counterparts, contributing to the successful coordination of cross-border criminal investigations.Commenting on his new joining at Eurojust, Mr Cladco said: \u2018Assuming the role of Liaison Prosecutor at Eurojust represents a great opportunity and an honour for me as a career prosecutor to play an active role in facilitating cooperation and mutual legal assistance in criminal matters between the Republic of Moldova and EU Member States and non-EU\u2026"
-        }
-      ],
-      "published": "Tue, 28 Jul 2026 14:00:00 +0200",
-      "published_parsed": [
-        2026,
-        7,
-        28,
-        12,
-        0,
-        0,
-        1,
-        209,
-        0
-      ],
-      "id": "8ef82e35-97cf-433e-91c8-1e48532b332c",
-      "guidislink": false,
-      "tags": [
-        {
-          "term": "Moldova",
-          "scheme": "Third states",
-          "label": null
-        }
-      ]
-    },
-    {
-      "title": "Arrests and searches in light of human trafficking investigation",
-      "title_detail": {
-        "type": "text/plain",
-        "language": "en",
-        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
-        "value": "Arrests and searches in light of human trafficking investigation"
-      },
-      "links": [
-        {
-          "rel": "alternate",
-          "type": "text/html",
-          "href": "https://www.eurojust.europa.eu/news/arrests-and-searches-light-human-trafficking-investigation"
-        }
-      ],
-      "link": "https://www.eurojust.europa.eu/news/arrests-and-searches-light-human-trafficking-investigation",
-      "field_list_image": "https://www.eurojust.europa.eu/sites/default/files/assets/images/hands-press-release1.jpg",
-      "field_list_image_1": "Hands on glass",
-      "summary": "Authorities took action in the Netherlands and Romania on 14 July in the context of a human trafficking investigation. Both countries work together in a joint investigation team coordinated by Eurojust.",
-      "summary_detail": {
-        "type": "text/html",
-        "language": "en",
-        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
-        "value": "Authorities took action in the Netherlands and Romania on 14 July in the context of a human trafficking investigation. Both countries work together in a joint investigation team coordinated by Eurojust."
-      },
-      "content": [
-        {
-          "type": "application/xhtml+xml",
-          "language": "en",
-          "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
-          "value": "During the actions, four suspects were arrested in Amsterdam, including in the red-light district and two suspects were arrested in Romania simultaneously. Twelve searches took place in both countries, where information and evidence were gathered to further the investigation. The suspects are currently in custody.Authorities are working together during the investigation through a joint investigation team set up at Eurojust. Eurojust and Europol have supported the investigation since the start and will continue to do so following yesterday\u2019s actions.The actions were carried out by the\u2026"
-        }
-      ],
-      "published": "Thu, 16 Jul 2026 14:00:00 +0200",
-      "published_parsed": [
-        2026,
-        7,
-        16,
-        12,
-        0,
-        0,
-        3,
-        197,
-        0
-      ],
-      "id": "b66fb0e0-fc92-4deb-8508-cd4f6b5bd01a",
-      "guidislink": false,
-      "tags": [
-        {
-          "term": "Trafficking in human beings",
-          "scheme": "Crime type",
-          "label": null
-        },
-        {
-          "term": "Joint investigation teams",
-          "scheme": "Judicial cooperation",
-          "label": null
-        },
-        {
-          "term": "Netherlands",
-          "scheme": "Member State",
-          "label": null
-        },
-        {
-          "term": "Romania",
-          "scheme": "Member State",
-          "label": null
-        },
-        {
-          "term": "Europol",
-          "scheme": "Partner",
           "label": null
         }
       ]
