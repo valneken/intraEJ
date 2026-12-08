@@ -1,6 +1,66 @@
 {
-  "timestamp": "2026-12-08 05:58:03",
+  "timestamp": "2026-12-08 17:43:04",
   "entries": [
+    {
+      "title": "Eurojust launches hub to help prosecutors get digital evidence across borders",
+      "title_detail": {
+        "type": "text/plain",
+        "language": "en",
+        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
+        "value": "Eurojust launches hub to help prosecutors get digital evidence across borders"
+      },
+      "links": [
+        {
+          "rel": "alternate",
+          "type": "text/html",
+          "href": "https://www.eurojust.europa.eu/news/eurojust-launches-hub-help-prosecutors-get-digital-evidence-across-borders"
+        }
+      ],
+      "link": "https://www.eurojust.europa.eu/news/eurojust-launches-hub-help-prosecutors-get-digital-evidence-across-borders",
+      "field_list_image": "https://www.eurojust.europa.eu/sites/default/files/assets/images/e-evidence-hub-press-release.png",
+      "field_list_image_1": "e-evidence hub",
+      "summary": "Eurojust is launching a new hub to help prosecutors and other judicial authorities obtain and preserve electronic evidence across borders. Today, nearly all forms of serious organised crime leave a digital footprint, making timely access to digital records critical to cross-border criminal investigations. The Eurojust e-Evidence Hub brings together the Agency\u2019s expertise and practical support to help national authorities apply the new EU regulation on electronic evidence, including by using the European Production Order and the European Preservation Order.",
+      "summary_detail": {
+        "type": "text/html",
+        "language": "en",
+        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
+        "value": "Eurojust is launching a new hub to help prosecutors and other judicial authorities obtain and preserve electronic evidence across borders. Today, nearly all forms of serious organised crime leave a digital footprint, making timely access to digital records critical to cross-border criminal investigations. The Eurojust e-Evidence Hub brings together the Agency\u2019s expertise and practical support to help national authorities apply the new EU regulation on electronic evidence, including by using the European Production Order and the European Preservation Order."
+      },
+      "content": [
+        {
+          "type": "application/xhtml+xml",
+          "language": "en",
+          "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
+          "value": "As the European Union Agency for Criminal Justice Cooperation, Eurojust brings together national authorities to coordinate investigations and prosecutions of serious cross-border crime. A growing part of this work involves securing electronic evidence (e-evidence). Text messages, device location data, emails and conversations in messaging apps can provide crucial evidence in a wide range of criminal cases.Accessing this evidence has traditionally posed legal and technical challenges. Authorities may struggle to establish where the data is stored, and a service provider may store data in\u2026"
+        }
+      ],
+      "published": "Tue, 08 Dec 2026 13:00:00 +0100",
+      "published_parsed": [
+        2026,
+        12,
+        8,
+        12,
+        0,
+        0,
+        1,
+        342,
+        0
+      ],
+      "id": "9f48d404-d4e5-446f-8459-6ec465c48408",
+      "guidislink": false,
+      "tags": [
+        {
+          "term": "Electronic evidence",
+          "scheme": "Judicial cooperation",
+          "label": null
+        },
+        {
+          "term": "Evidence",
+          "scheme": "Judicial cooperation",
+          "label": null
+        }
+      ]
+    },
     {
       "title": "Criminal groups of over 70 robbers halted during Eurojust coordinated operation",
       "title_detail": {
@@ -3410,71 +3470,6 @@
         {
           "term": "Europol",
           "scheme": "Partner",
-          "label": null
-        }
-      ]
-    },
-    {
-      "title": "Growing number of data requests and complex legal landscape among key challenges for accessing electronic evidence",
-      "title_detail": {
-        "type": "text/plain",
-        "language": "en",
-        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
-        "value": "Growing number of data requests and complex legal landscape among key challenges for accessing electronic evidence"
-      },
-      "links": [
-        {
-          "rel": "alternate",
-          "type": "text/html",
-          "href": "https://www.eurojust.europa.eu/news/growing-number-data-requests-and-complex-legal-landscape-among-key-challenges-accessing"
-        }
-      ],
-      "link": "https://www.eurojust.europa.eu/news/growing-number-data-requests-and-complex-legal-landscape-among-key-challenges-accessing",
-      "field_list_image": "https://www.eurojust.europa.eu/sites/default/files/assets/images/sirius-electronic-evidence-situation-report-2025.png",
-      "field_list_image_1": "cover image publication",
-      "summary": "Read publicationThe SIRIUS Electronic Evidence Situation Report presents the current challenges law enforcement, judicial authorities and service providers face when accessing electronic evidence. The report also looks at the EU e-Evidence legislative package that will make it easier and faster to obtain evidence, while safeguarding fundamental rights.",
-      "summary_detail": {
-        "type": "text/html",
-        "language": "en",
-        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
-        "value": "Read publicationThe SIRIUS Electronic Evidence Situation Report presents the current challenges law enforcement, judicial authorities and service providers face when accessing electronic evidence. The report also looks at the EU e-Evidence legislative package that will make it easier and faster to obtain evidence, while safeguarding fundamental rights."
-      },
-      "content": [
-        {
-          "type": "application/xhtml+xml",
-          "language": "en",
-          "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
-          "value": "Over half of all criminal investigations today include a request for cross-border access to electronic evidence such as texts, e-mails or messages in apps. However, gaining access to electronic evidence presents significant legal and technical challenges. For instance, evidence may be stored in an unknown location, servers can be spread across different countries, and there are no harmonised deadlines for how long service providers have to preserve data or reply to legal requests.As the knowledge hub for cross-border access to electronic evidence, the SIRIUS Project (co-implemented by Europol\u2026"
-        }
-      ],
-      "published": "Thu, 27 Aug 2026 14:00:00 +0200",
-      "published_parsed": [
-        2026,
-        8,
-        27,
-        12,
-        0,
-        0,
-        3,
-        239,
-        0
-      ],
-      "id": "63ab55c8-f0d5-4b51-8f02-e8fc08659eb9",
-      "guidislink": false,
-      "tags": [
-        {
-          "term": "Electronic evidence",
-          "scheme": "Judicial cooperation",
-          "label": null
-        },
-        {
-          "term": "Europol",
-          "scheme": "Partner",
-          "label": null
-        },
-        {
-          "term": "Sirius",
-          "scheme": "Projects",
           "label": null
         }
       ]
