@@ -1,6 +1,91 @@
 {
-  "timestamp": "2026-12-12 04:51:00",
+  "timestamp": "2026-12-12 21:19:41",
   "entries": [
+    {
+      "title": "High value target of mafia-type clan apprehended in Spain",
+      "title_detail": {
+        "type": "text/plain",
+        "language": "en",
+        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
+        "value": "High value target of mafia-type clan apprehended in Spain"
+      },
+      "links": [
+        {
+          "rel": "alternate",
+          "type": "text/html",
+          "href": "https://www.eurojust.europa.eu/news/high-value-target-mafia-type-clan-apprehended-spain"
+        }
+      ],
+      "link": "https://www.eurojust.europa.eu/news/high-value-target-mafia-type-clan-apprehended-spain",
+      "field_list_image": "https://www.eurojust.europa.eu/sites/default/files/assets/images/web-it-es-mafia-like-casse-0.jpg",
+      "field_list_image_1": "hands handcuffed",
+      "summary": "As part of a larger operation by Italian authorities, Eurojust coordinated the arrest of a high value target in Spain. The individual is suspected of membership of a mafia-type organisation, money laundering and drug trafficking.",
+      "summary_detail": {
+        "type": "text/html",
+        "language": "en",
+        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
+        "value": "As part of a larger operation by Italian authorities, Eurojust coordinated the arrest of a high value target in Spain. The individual is suspected of membership of a mafia-type organisation, money laundering and drug trafficking."
+      },
+      "content": [
+        {
+          "type": "application/xhtml+xml",
+          "language": "en",
+          "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
+          "value": "Through cooperation at Eurojust, Spanish authorities supported their Italian counterparts to ensure that the suspect was arrested in Madrid and his houses in Marbella and Madrid were searched and seized. Eurojust ensured that the European Arrest Warrant and the European Investigation Orders were able to be executed during the action day on 11 December.The arrest of the high value target is part of a larger investigation by the Italian authorities. Their five-year investigation into the Nuvoletta clan culminated in the arrest of 23 members and the seizure of real estate and bank accounts\u2026"
+        }
+      ],
+      "published": "Fri, 11 Dec 2026 13:00:00 +0100",
+      "published_parsed": [
+        2026,
+        12,
+        11,
+        12,
+        0,
+        0,
+        4,
+        345,
+        0
+      ],
+      "id": "5a3f4136-2f64-4926-b988-3d6ecc1adf78",
+      "guidislink": false,
+      "tags": [
+        {
+          "term": "Drug trafficking",
+          "scheme": "Crime type",
+          "label": null
+        },
+        {
+          "term": "Money laundering",
+          "scheme": "Crime type",
+          "label": null
+        },
+        {
+          "term": "Organised crime",
+          "scheme": "Crime type",
+          "label": null
+        },
+        {
+          "term": "European Arrest Warrant",
+          "scheme": "Judicial cooperation",
+          "label": null
+        },
+        {
+          "term": "European Investigation Order",
+          "scheme": "Judicial cooperation",
+          "label": null
+        },
+        {
+          "term": "Italy",
+          "scheme": "Member State",
+          "label": null
+        },
+        {
+          "term": "Spain",
+          "scheme": "Member State",
+          "label": null
+        }
+      ]
+    },
     {
       "title": "Eurojust launches hub to help prosecutors get digital evidence across borders",
       "title_detail": {
@@ -737,66 +822,6 @@
       ]
     },
     {
-      "title": "Practitioners exchange expertise on the response to evolving threats at Eurojust\u2019s annual counter-terrorism meeting",
-      "title_detail": {
-        "type": "text/plain",
-        "language": "en",
-        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
-        "value": "Practitioners exchange expertise on the response to evolving threats at Eurojust\u2019s annual counter-terrorism meeting"
-      },
-      "links": [
-        {
-          "rel": "alternate",
-          "type": "text/html",
-          "href": "https://www.eurojust.europa.eu/news/practitioners-exchange-expertise-response-evolving-threats-eurojusts-annual-counter-terrorism"
-        }
-      ],
-      "link": "https://www.eurojust.europa.eu/news/practitioners-exchange-expertise-response-evolving-threats-eurojusts-annual-counter-terrorism",
-      "field_list_image": "https://www.eurojust.europa.eu/sites/default/files/assets/images/shutterstock-2436082839.png",
-      "field_list_image_1": "shutterstock image",
-      "summary": "On 17-18 November 2026, specialised prosecutors and other experts from 34 countries, along with representatives of EU institutions, gathered at Eurojust for its annual meeting on counter-terrorism.",
-      "summary_detail": {
-        "type": "text/html",
-        "language": "en",
-        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
-        "value": "On 17-18 November 2026, specialised prosecutors and other experts from 34 countries, along with representatives of EU institutions, gathered at Eurojust for its annual meeting on counter-terrorism."
-      },
-      "content": [
-        {
-          "type": "application/xhtml+xml",
-          "language": "en",
-          "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
-          "value": "Among the key topics this year was the new dynamics of terrorism and how to respond to evolving threats. Participants also discussed the challenges surrounding the legal qualification of complex and blurred cases. They also examined the links between terrorism and the Incel movement, as well as the emerging threat posed by nihilistic violent extremist networks.The meeting was opened by Mr Michael Schmid, President of Eurojust, and Mr Baudouin Thouvenot, National Member for France and Chair of the Eurojust Counter-Terrorism Team. Representatives of the Office of the EU Counter-Terrorism\u2026"
-        }
-      ],
-      "published": "Wed, 18 Nov 2026 13:00:00 +0100",
-      "published_parsed": [
-        2026,
-        11,
-        18,
-        12,
-        0,
-        0,
-        2,
-        322,
-        0
-      ],
-      "id": "a70e192f-189a-423e-9cf6-95e298f5602f",
-      "guidislink": false,
-      "tags": [
-        {
-          "term": "Terrorism",
-          "scheme": "Crime type",
-          "label": null
-        },
-        {
-          "term": "Counter-terrorism register",
-          "scheme": "Eurojust Tools",
-          "label": null
-        }
-      ]
-    },
-    {
       "title": "Breakthrough in case of mass bomb threats against schools in the Czech Republic, Slovakia and Latvia \u2013 suspect detained",
       "title_detail": {
         "type": "text/plain",
@@ -867,6 +892,66 @@
         {
           "term": "Ukraine",
           "scheme": "Third states",
+          "label": null
+        }
+      ]
+    },
+    {
+      "title": "Practitioners exchange expertise on the response to evolving threats at Eurojust\u2019s annual counter-terrorism meeting",
+      "title_detail": {
+        "type": "text/plain",
+        "language": "en",
+        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
+        "value": "Practitioners exchange expertise on the response to evolving threats at Eurojust\u2019s annual counter-terrorism meeting"
+      },
+      "links": [
+        {
+          "rel": "alternate",
+          "type": "text/html",
+          "href": "https://www.eurojust.europa.eu/news/practitioners-exchange-expertise-response-evolving-threats-eurojusts-annual-counter-terrorism"
+        }
+      ],
+      "link": "https://www.eurojust.europa.eu/news/practitioners-exchange-expertise-response-evolving-threats-eurojusts-annual-counter-terrorism",
+      "field_list_image": "https://www.eurojust.europa.eu/sites/default/files/assets/images/shutterstock-2436082839.png",
+      "field_list_image_1": "shutterstock image",
+      "summary": "On 17-18 November 2026, specialised prosecutors and other experts from 34 countries, along with representatives of EU institutions, gathered at Eurojust for its annual meeting on counter-terrorism.",
+      "summary_detail": {
+        "type": "text/html",
+        "language": "en",
+        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
+        "value": "On 17-18 November 2026, specialised prosecutors and other experts from 34 countries, along with representatives of EU institutions, gathered at Eurojust for its annual meeting on counter-terrorism."
+      },
+      "content": [
+        {
+          "type": "application/xhtml+xml",
+          "language": "en",
+          "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
+          "value": "Among the key topics this year was the new dynamics of terrorism and how to respond to evolving threats. Participants also discussed the challenges surrounding the legal qualification of complex and blurred cases. They also examined the links between terrorism and the Incel movement, as well as the emerging threat posed by nihilistic violent extremist networks.The meeting was opened by Mr Michael Schmid, President of Eurojust, and Mr Baudouin Thouvenot, National Member for France and Chair of the Eurojust Counter-Terrorism Team. Representatives of the Office of the EU Counter-Terrorism\u2026"
+        }
+      ],
+      "published": "Wed, 18 Nov 2026 13:00:00 +0100",
+      "published_parsed": [
+        2026,
+        11,
+        18,
+        12,
+        0,
+        0,
+        2,
+        322,
+        0
+      ],
+      "id": "a70e192f-189a-423e-9cf6-95e298f5602f",
+      "guidislink": false,
+      "tags": [
+        {
+          "term": "Terrorism",
+          "scheme": "Crime type",
+          "label": null
+        },
+        {
+          "term": "Counter-terrorism register",
+          "scheme": "Eurojust Tools",
           "label": null
         }
       ]
@@ -952,81 +1037,6 @@
       ]
     },
     {
-      "title": "Eurojust annual meeting on migrant smuggling takes stock of evolving trends and future cooperation",
-      "title_detail": {
-        "type": "text/plain",
-        "language": "en",
-        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
-        "value": "Eurojust annual meeting on migrant smuggling takes stock of evolving trends and future cooperation"
-      },
-      "links": [
-        {
-          "rel": "alternate",
-          "type": "text/html",
-          "href": "https://www.eurojust.europa.eu/news/eurojust-annual-meeting-migrant-smuggling-takes-stock-evolving-trends-and-future-cooperation"
-        }
-      ],
-      "link": "https://www.eurojust.europa.eu/news/eurojust-annual-meeting-migrant-smuggling-takes-stock-evolving-trends-and-future-cooperation",
-      "field_list_image": "https://www.eurojust.europa.eu/sites/default/files/assets/images/eurojust-annual-meeting-on-migrant-smuggling-2026.png",
-      "field_list_image_1": "Group picture",
-      "summary": "Migrant smuggling networks are increasingly operating from outside the EU, moving money through informal channels and making use of social media and digital platforms for advertisement and recruitment. Prosecutors met at Eurojust this week to discuss how to adapt their response and strengthen international cooperation.",
-      "summary_detail": {
-        "type": "text/html",
-        "language": "en",
-        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
-        "value": "Migrant smuggling networks are increasingly operating from outside the EU, moving money through informal channels and making use of social media and digital platforms for advertisement and recruitment. Prosecutors met at Eurojust this week to discuss how to adapt their response and strengthen international cooperation."
-      },
-      "content": [
-        {
-          "type": "application/xhtml+xml",
-          "language": "en",
-          "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
-          "value": "The two-day meeting, held on 11-12 November, brought judicial practitioners from across Europe together with representatives of the European Commission, Europol, the UN Office on Drugs and Crime (UNODC) and the Council of Europe. The meeting also served as a plenary of Eurojust\u2019s Focus Group for Prosecutors on Migrant Smuggling.Ms Heli Vesaaja, Eurojust National Member for Finland and Chair of the Anti-trafficking Team said, \u201cSmuggling networks are quick to adapt to changing circumstance. Prosecutors must do the same. Meetings such as this one allow prosecutors to share what trends they are\u2026"
-        }
-      ],
-      "published": "Thu, 12 Nov 2026 13:00:00 +0100",
-      "published_parsed": [
-        2026,
-        11,
-        12,
-        12,
-        0,
-        0,
-        3,
-        316,
-        0
-      ],
-      "id": "33899d2c-4820-450a-9fc8-0a88b4922639",
-      "guidislink": false,
-      "tags": [
-        {
-          "term": "Migrant smuggling",
-          "scheme": "Crime type",
-          "label": null
-        },
-        {
-          "term": "Council of Europe",
-          "scheme": "Partner",
-          "label": null
-        },
-        {
-          "term": "European Commission",
-          "scheme": "Partner",
-          "label": null
-        },
-        {
-          "term": "Europol",
-          "scheme": "Partner",
-          "label": null
-        },
-        {
-          "term": "UNODC",
-          "scheme": "Partner",
-          "label": null
-        }
-      ]
-    },
-    {
       "title": "Eurojust-supported investigation shuts down network supplying large quantities of cocaine into Europe",
       "title_detail": {
         "type": "text/plain",
@@ -1097,6 +1107,81 @@
         {
           "term": "Switzerland",
           "scheme": "Third states",
+          "label": null
+        }
+      ]
+    },
+    {
+      "title": "Eurojust annual meeting on migrant smuggling takes stock of evolving trends and future cooperation",
+      "title_detail": {
+        "type": "text/plain",
+        "language": "en",
+        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
+        "value": "Eurojust annual meeting on migrant smuggling takes stock of evolving trends and future cooperation"
+      },
+      "links": [
+        {
+          "rel": "alternate",
+          "type": "text/html",
+          "href": "https://www.eurojust.europa.eu/news/eurojust-annual-meeting-migrant-smuggling-takes-stock-evolving-trends-and-future-cooperation"
+        }
+      ],
+      "link": "https://www.eurojust.europa.eu/news/eurojust-annual-meeting-migrant-smuggling-takes-stock-evolving-trends-and-future-cooperation",
+      "field_list_image": "https://www.eurojust.europa.eu/sites/default/files/assets/images/eurojust-annual-meeting-on-migrant-smuggling-2026.png",
+      "field_list_image_1": "Group picture",
+      "summary": "Migrant smuggling networks are increasingly operating from outside the EU, moving money through informal channels and making use of social media and digital platforms for advertisement and recruitment. Prosecutors met at Eurojust this week to discuss how to adapt their response and strengthen international cooperation.",
+      "summary_detail": {
+        "type": "text/html",
+        "language": "en",
+        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
+        "value": "Migrant smuggling networks are increasingly operating from outside the EU, moving money through informal channels and making use of social media and digital platforms for advertisement and recruitment. Prosecutors met at Eurojust this week to discuss how to adapt their response and strengthen international cooperation."
+      },
+      "content": [
+        {
+          "type": "application/xhtml+xml",
+          "language": "en",
+          "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
+          "value": "The two-day meeting, held on 11-12 November, brought judicial practitioners from across Europe together with representatives of the European Commission, Europol, the UN Office on Drugs and Crime (UNODC) and the Council of Europe. The meeting also served as a plenary of Eurojust\u2019s Focus Group for Prosecutors on Migrant Smuggling.Ms Heli Vesaaja, Eurojust National Member for Finland and Chair of the Anti-trafficking Team said, \u201cSmuggling networks are quick to adapt to changing circumstance. Prosecutors must do the same. Meetings such as this one allow prosecutors to share what trends they are\u2026"
+        }
+      ],
+      "published": "Thu, 12 Nov 2026 13:00:00 +0100",
+      "published_parsed": [
+        2026,
+        11,
+        12,
+        12,
+        0,
+        0,
+        3,
+        316,
+        0
+      ],
+      "id": "33899d2c-4820-450a-9fc8-0a88b4922639",
+      "guidislink": false,
+      "tags": [
+        {
+          "term": "Migrant smuggling",
+          "scheme": "Crime type",
+          "label": null
+        },
+        {
+          "term": "Council of Europe",
+          "scheme": "Partner",
+          "label": null
+        },
+        {
+          "term": "European Commission",
+          "scheme": "Partner",
+          "label": null
+        },
+        {
+          "term": "Europol",
+          "scheme": "Partner",
+          "label": null
+        },
+        {
+          "term": "UNODC",
+          "scheme": "Partner",
           "label": null
         }
       ]
@@ -1467,66 +1552,6 @@
       ]
     },
     {
-      "title": "Accountability for core international crimes on the agenda during visit of UN High Commissioner for Human Rights to Eurojust",
-      "title_detail": {
-        "type": "text/plain",
-        "language": "en",
-        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
-        "value": "Accountability for core international crimes on the agenda during visit of UN High Commissioner for Human Rights to Eurojust"
-      },
-      "links": [
-        {
-          "rel": "alternate",
-          "type": "text/html",
-          "href": "https://www.eurojust.europa.eu/news/accountability-core-international-crimes-agenda-during-visit-un-high-commissioner-human-rights"
-        }
-      ],
-      "link": "https://www.eurojust.europa.eu/news/accountability-core-international-crimes-agenda-during-visit-un-high-commissioner-human-rights",
-      "field_list_image": "https://www.eurojust.europa.eu/sites/default/files/assets/images/accountability-for-core-international-crimes-on-the-agenda-during-visit-of-un-high-commissioner.png",
-      "field_list_image_1": "Accountability for core international crimes on the agenda during visit of UN High Commissioner for Human Rights to Eurojust",
-      "summary": "Ensuring that those responsible for the gravest crimes are held to account was at the heart of today\u2019s visit of UN High Commissioner for Human Rights Volker T\u00fcrk to Eurojust. He met with Eurojust President Michael Schmid and the Head of the Genocide Prosecution Network Secretariat Matevz Pezdirc.",
-      "summary_detail": {
-        "type": "text/html",
-        "language": "en",
-        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
-        "value": "Ensuring that those responsible for the gravest crimes are held to account was at the heart of today\u2019s visit of UN High Commissioner for Human Rights Volker T\u00fcrk to Eurojust. He met with Eurojust President Michael Schmid and the Head of the Genocide Prosecution Network Secretariat Matevz Pezdirc."
-      },
-      "content": [
-        {
-          "type": "application/xhtml+xml",
-          "language": "en",
-          "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
-          "value": "The High Commissioner was briefed on Eurojust\u2019s role in supporting national judicial authorities across the EU and beyond in tackling serious cross-border crime. This includes the investigation and prosecution of core international crimes, particularly in the context of the war in Ukraine. Through its Core International Crimes Evidence Database (CICED), Eurojust helps national authorities preserve, analyse and share evidence across jurisdictions, identify links between investigations and build stronger cases.Also on the agenda was the existing cooperation between the UN Office of the High\u2026"
-        }
-      ],
-      "published": "Tue, 03 Nov 2026 13:00:00 +0100",
-      "published_parsed": [
-        2026,
-        11,
-        3,
-        12,
-        0,
-        0,
-        1,
-        307,
-        0
-      ],
-      "id": "1040ba1c-384e-4eaa-b893-b1955b42496a",
-      "guidislink": false,
-      "tags": [
-        {
-          "term": "Core international crimes",
-          "scheme": "Crime type",
-          "label": null
-        },
-        {
-          "term": "Genocide Prosecution Network",
-          "scheme": "Partner",
-          "label": null
-        }
-      ]
-    },
-    {
       "title": "International investment fraud scheme dismantled: seven arrests",
       "title_detail": {
         "type": "text/plain",
@@ -1617,6 +1642,66 @@
         {
           "term": "North Macedonia",
           "scheme": "Third states",
+          "label": null
+        }
+      ]
+    },
+    {
+      "title": "Accountability for core international crimes on the agenda during visit of UN High Commissioner for Human Rights to Eurojust",
+      "title_detail": {
+        "type": "text/plain",
+        "language": "en",
+        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
+        "value": "Accountability for core international crimes on the agenda during visit of UN High Commissioner for Human Rights to Eurojust"
+      },
+      "links": [
+        {
+          "rel": "alternate",
+          "type": "text/html",
+          "href": "https://www.eurojust.europa.eu/news/accountability-core-international-crimes-agenda-during-visit-un-high-commissioner-human-rights"
+        }
+      ],
+      "link": "https://www.eurojust.europa.eu/news/accountability-core-international-crimes-agenda-during-visit-un-high-commissioner-human-rights",
+      "field_list_image": "https://www.eurojust.europa.eu/sites/default/files/assets/images/accountability-for-core-international-crimes-on-the-agenda-during-visit-of-un-high-commissioner.png",
+      "field_list_image_1": "Accountability for core international crimes on the agenda during visit of UN High Commissioner for Human Rights to Eurojust",
+      "summary": "Ensuring that those responsible for the gravest crimes are held to account was at the heart of today\u2019s visit of UN High Commissioner for Human Rights Volker T\u00fcrk to Eurojust. He met with Eurojust President Michael Schmid and the Head of the Genocide Prosecution Network Secretariat Matevz Pezdirc.",
+      "summary_detail": {
+        "type": "text/html",
+        "language": "en",
+        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
+        "value": "Ensuring that those responsible for the gravest crimes are held to account was at the heart of today\u2019s visit of UN High Commissioner for Human Rights Volker T\u00fcrk to Eurojust. He met with Eurojust President Michael Schmid and the Head of the Genocide Prosecution Network Secretariat Matevz Pezdirc."
+      },
+      "content": [
+        {
+          "type": "application/xhtml+xml",
+          "language": "en",
+          "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
+          "value": "The High Commissioner was briefed on Eurojust\u2019s role in supporting national judicial authorities across the EU and beyond in tackling serious cross-border crime. This includes the investigation and prosecution of core international crimes, particularly in the context of the war in Ukraine. Through its Core International Crimes Evidence Database (CICED), Eurojust helps national authorities preserve, analyse and share evidence across jurisdictions, identify links between investigations and build stronger cases.Also on the agenda was the existing cooperation between the UN Office of the High\u2026"
+        }
+      ],
+      "published": "Tue, 03 Nov 2026 13:00:00 +0100",
+      "published_parsed": [
+        2026,
+        11,
+        3,
+        12,
+        0,
+        0,
+        1,
+        307,
+        0
+      ],
+      "id": "1040ba1c-384e-4eaa-b893-b1955b42496a",
+      "guidislink": false,
+      "tags": [
+        {
+          "term": "Core international crimes",
+          "scheme": "Crime type",
+          "label": null
+        },
+        {
+          "term": "Genocide Prosecution Network",
+          "scheme": "Partner",
           "label": null
         }
       ]
@@ -2285,6 +2370,71 @@
       ]
     },
     {
+      "title": "Bringing African stakeholders together to advance accountability for core international crimes through financial investigations",
+      "title_detail": {
+        "type": "text/plain",
+        "language": "en",
+        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
+        "value": "Bringing African stakeholders together to advance accountability for core international crimes through financial investigations"
+      },
+      "links": [
+        {
+          "rel": "alternate",
+          "type": "text/html",
+          "href": "https://www.eurojust.europa.eu/news/bringing-african-stakeholders-together-advance-accountability-core-international-crimes"
+        }
+      ],
+      "link": "https://www.eurojust.europa.eu/news/bringing-african-stakeholders-together-advance-accountability-core-international-crimes",
+      "field_list_image": "https://www.eurojust.europa.eu/sites/default/files/assets/images/bringing-african-stakeholders-together-to-advance-accountability-for-core-international-crimes-through-financial-investigations.png",
+      "field_list_image_1": "Bringing African stakeholders together to advance accountability for core international crimes through financial investigations",
+      "summary": "The National Authorities Against Impunity project of the Genocide Prosecution Network and Eurojust, in collaboration with the Wayamo Foundation, organised a two-day symposium on \u201cfinancial investigations as a tool to advance accountability for core international crimes\u201d in Mauritius on 29 and 30 September.",
+      "summary_detail": {
+        "type": "text/html",
+        "language": "en",
+        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
+        "value": "The National Authorities Against Impunity project of the Genocide Prosecution Network and Eurojust, in collaboration with the Wayamo Foundation, organised a two-day symposium on \u201cfinancial investigations as a tool to advance accountability for core international crimes\u201d in Mauritius on 29 and 30 September."
+      },
+      "content": [
+        {
+          "type": "application/xhtml+xml",
+          "language": "en",
+          "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
+          "value": "The symposium was a direct follow-up to a high-level study visit by prosecutors from Kenya, Uganda, Mauritius and South Africa to The Hague in April 2026. Representatives from Botswana and Zambia also participated, further enriching the exchange of experiences and expertise.The meeting brought together practitioners from the International Criminal Court, civil society organisations The Sentry and REDRESS, and the Swedish, Dutch and British war crimes units. Participants concluded that financial investigations can generate both lead information and evidence for the investigation and\u2026"
+        }
+      ],
+      "published": "Fri, 02 Oct 2026 14:00:00 +0200",
+      "published_parsed": [
+        2026,
+        10,
+        2,
+        12,
+        0,
+        0,
+        4,
+        275,
+        0
+      ],
+      "id": "54dd6c00-3228-4d2e-856c-b33259ad1f48",
+      "guidislink": false,
+      "tags": [
+        {
+          "term": "Genocide Prosecution Network",
+          "scheme": "Partner",
+          "label": null
+        },
+        {
+          "term": "Third countries",
+          "scheme": "Partner",
+          "label": null
+        },
+        {
+          "term": "IMPNA",
+          "scheme": "Projects",
+          "label": null
+        }
+      ]
+    },
+    {
       "title": "Drug traffickers using commercial flights halted by international coalition",
       "title_detail": {
         "type": "text/plain",
@@ -2360,71 +2510,6 @@
         {
           "term": "Europol",
           "scheme": "Partner",
-          "label": null
-        }
-      ]
-    },
-    {
-      "title": "Bringing African stakeholders together to advance accountability for core international crimes through financial investigations",
-      "title_detail": {
-        "type": "text/plain",
-        "language": "en",
-        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
-        "value": "Bringing African stakeholders together to advance accountability for core international crimes through financial investigations"
-      },
-      "links": [
-        {
-          "rel": "alternate",
-          "type": "text/html",
-          "href": "https://www.eurojust.europa.eu/news/bringing-african-stakeholders-together-advance-accountability-core-international-crimes"
-        }
-      ],
-      "link": "https://www.eurojust.europa.eu/news/bringing-african-stakeholders-together-advance-accountability-core-international-crimes",
-      "field_list_image": "https://www.eurojust.europa.eu/sites/default/files/assets/images/bringing-african-stakeholders-together-to-advance-accountability-for-core-international-crimes-through-financial-investigations.png",
-      "field_list_image_1": "Bringing African stakeholders together to advance accountability for core international crimes through financial investigations",
-      "summary": "The National Authorities Against Impunity project of the Genocide Prosecution Network and Eurojust, in collaboration with the Wayamo Foundation, organised a two-day symposium on \u201cfinancial investigations as a tool to advance accountability for core international crimes\u201d in Mauritius on 29 and 30 September.",
-      "summary_detail": {
-        "type": "text/html",
-        "language": "en",
-        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
-        "value": "The National Authorities Against Impunity project of the Genocide Prosecution Network and Eurojust, in collaboration with the Wayamo Foundation, organised a two-day symposium on \u201cfinancial investigations as a tool to advance accountability for core international crimes\u201d in Mauritius on 29 and 30 September."
-      },
-      "content": [
-        {
-          "type": "application/xhtml+xml",
-          "language": "en",
-          "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
-          "value": "The symposium was a direct follow-up to a high-level study visit by prosecutors from Kenya, Uganda, Mauritius and South Africa to The Hague in April 2026. Representatives from Botswana and Zambia also participated, further enriching the exchange of experiences and expertise.The meeting brought together practitioners from the International Criminal Court, civil society organisations The Sentry and REDRESS, and the Swedish, Dutch and British war crimes units. Participants concluded that financial investigations can generate both lead information and evidence for the investigation and\u2026"
-        }
-      ],
-      "published": "Fri, 02 Oct 2026 14:00:00 +0200",
-      "published_parsed": [
-        2026,
-        10,
-        2,
-        12,
-        0,
-        0,
-        4,
-        275,
-        0
-      ],
-      "id": "54dd6c00-3228-4d2e-856c-b33259ad1f48",
-      "guidislink": false,
-      "tags": [
-        {
-          "term": "Genocide Prosecution Network",
-          "scheme": "Partner",
-          "label": null
-        },
-        {
-          "term": "Third countries",
-          "scheme": "Partner",
-          "label": null
-        },
-        {
-          "term": "IMPNA",
-          "scheme": "Projects",
           "label": null
         }
       ]
@@ -3379,96 +3464,6 @@
         },
         {
           "term": "Third countries",
-          "scheme": "Partner",
-          "label": null
-        }
-      ]
-    },
-    {
-      "title": "International drug trafficking network halted: seven arrests",
-      "title_detail": {
-        "type": "text/plain",
-        "language": "en",
-        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
-        "value": "International drug trafficking network halted: seven arrests"
-      },
-      "links": [
-        {
-          "rel": "alternate",
-          "type": "text/html",
-          "href": "https://www.eurojust.europa.eu/news/international-drug-trafficking-network-halted-seven-arrests"
-        }
-      ],
-      "link": "https://www.eurojust.europa.eu/news/international-drug-trafficking-network-halted-seven-arrests",
-      "field_list_image": "https://www.eurojust.europa.eu/sites/default/files/assets/images/ro-drug-case-web.jpg",
-      "field_list_image_1": "police in action",
-      "summary": "Cooperation on an intricate criminal investigation has led to the interception of drug shipments across Europe with a market value of EUR25million. The network offered drug transport services to other criminal groups as a form of \u2018crime as a service\u2019. Eurojust coordinated judicial cooperation during parts of the investigation. An action day in Romania led to the arrest of seven suspected members of the network.",
-      "summary_detail": {
-        "type": "text/html",
-        "language": "en",
-        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
-        "value": "Cooperation on an intricate criminal investigation has led to the interception of drug shipments across Europe with a market value of EUR25million. The network offered drug transport services to other criminal groups as a form of \u2018crime as a service\u2019. Eurojust coordinated judicial cooperation during parts of the investigation. An action day in Romania led to the arrest of seven suspected members of the network."
-      },
-      "content": [
-        {
-          "type": "application/xhtml+xml",
-          "language": "en",
-          "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
-          "value": "On 24 August, Romanian authorities searched 16 premises across the country, collecting important evidence. The evidence indicates that the drug trafficking network began operating in September 2023. Through a pyramid structure, the group made significant profits by providing drug transport services to other criminal groups. They transported large quantities of drugs from Spain to various other European countries. The drugs were transported in trucks with hidden compartments. To hide their profits, they set up legal companies as a front. If truck drivers were caught trafficking drugs, the\u2026"
-        }
-      ],
-      "published": "Mon, 31 Aug 2026 14:00:00 +0200",
-      "published_parsed": [
-        2026,
-        8,
-        31,
-        12,
-        0,
-        0,
-        0,
-        243,
-        0
-      ],
-      "id": "1c88ad05-e0b5-4b05-b072-39132a2e915d",
-      "guidislink": false,
-      "tags": [
-        {
-          "term": "Drug trafficking",
-          "scheme": "Crime type",
-          "label": null
-        },
-        {
-          "term": "Organised crime",
-          "scheme": "Crime type",
-          "label": null
-        },
-        {
-          "term": "France",
-          "scheme": "Member State",
-          "label": null
-        },
-        {
-          "term": "Germany",
-          "scheme": "Member State",
-          "label": null
-        },
-        {
-          "term": "Italy",
-          "scheme": "Member State",
-          "label": null
-        },
-        {
-          "term": "Romania",
-          "scheme": "Member State",
-          "label": null
-        },
-        {
-          "term": "Spain",
-          "scheme": "Member State",
-          "label": null
-        },
-        {
-          "term": "Europol",
           "scheme": "Partner",
           "label": null
         }
