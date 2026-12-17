@@ -1,6 +1,81 @@
 {
-  "timestamp": "2026-12-17 12:07:23",
+  "timestamp": "2026-12-17 21:38:23",
   "entries": [
+    {
+      "title": "Human trafficking Network from Colombia to Europe shut down thanks to Eurojust support",
+      "title_detail": {
+        "type": "text/plain",
+        "language": "en",
+        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
+        "value": "Human trafficking Network from Colombia to Europe shut down thanks to Eurojust support"
+      },
+      "links": [
+        {
+          "rel": "alternate",
+          "type": "text/html",
+          "href": "https://www.eurojust.europa.eu/news/human-trafficking-network-colombia-europe-shut-down-thanks-eurojust-support"
+        }
+      ],
+      "link": "https://www.eurojust.europa.eu/news/human-trafficking-network-colombia-europe-shut-down-thanks-eurojust-support",
+      "field_list_image": "https://www.eurojust.europa.eu/sites/default/files/assets/images/ro-de-thb-pr-6.11.26.jpg",
+      "field_list_image_1": "hand",
+      "summary": "With the active coordination from Eurojust, a joint investigation team set up by France and Colombia and supported by Spain helped authorities dismantle an international human trafficking network suspected of sexually exploiting young women. During coordinated action from 1 to 3 December 2026, authorities reported 13 arrests across the three countries. Four people were indicted in France, seven were arrested in Spain and the two alleged leaders of the network were arrested in Colombia.",
+      "summary_detail": {
+        "type": "text/html",
+        "language": "en",
+        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
+        "value": "With the active coordination from Eurojust, a joint investigation team set up by France and Colombia and supported by Spain helped authorities dismantle an international human trafficking network suspected of sexually exploiting young women. During coordinated action from 1 to 3 December 2026, authorities reported 13 arrests across the three countries. Four people were indicted in France, seven were arrested in Spain and the two alleged leaders of the network were arrested in Colombia."
+      },
+      "content": [
+        {
+          "type": "application/xhtml+xml",
+          "language": "en",
+          "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
+          "value": "Authorities began their investigation in southern France in February 2024, when a couple of Colombian origin was taken into custody at a routine check at Toulon train station. Authorities discovered a large quantity of condoms in the couple\u2019s personal belongings along with notebooks detailing transactional accounts. Once in custody, the man acknowledged that he indeed was travelling with a sex worker and was entrusted to ensure her protection. Authorities discovered in the seized notebook, transactions exceeding EUR 60 000 euros over eight months and listed the names of several young women\u2026"
+        }
+      ],
+      "published": "Thu, 17 Dec 2026 13:00:00 +0100",
+      "published_parsed": [
+        2026,
+        12,
+        17,
+        12,
+        0,
+        0,
+        3,
+        351,
+        0
+      ],
+      "id": "0e0ee6cc-7921-4e34-ba81-ca4b1eff8e22",
+      "guidislink": false,
+      "tags": [
+        {
+          "term": "Trafficking in human beings",
+          "scheme": "Crime type",
+          "label": null
+        },
+        {
+          "term": "Joint investigation teams",
+          "scheme": "Judicial cooperation",
+          "label": null
+        },
+        {
+          "term": "France",
+          "scheme": "Member State",
+          "label": null
+        },
+        {
+          "term": "Spain",
+          "scheme": "Member State",
+          "label": null
+        },
+        {
+          "term": "Third countries",
+          "scheme": "Partner",
+          "label": null
+        }
+      ]
+    },
     {
       "title": "Eurojust hosts first study visits on intellectual property matters in cooperation with EUIPO",
       "title_detail": {
@@ -397,61 +472,6 @@
       ]
     },
     {
-      "title": "Western Balkans and Latin American prosecutors meet in the Dominican Republic for the fourth time to strengthen cooperation in the fight against organised crime",
-      "title_detail": {
-        "type": "text/plain",
-        "language": "en",
-        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
-        "value": "Western Balkans and Latin American prosecutors meet in the Dominican Republic for the fourth time to strengthen cooperation in the fight against organised crime"
-      },
-      "links": [
-        {
-          "rel": "alternate",
-          "type": "text/html",
-          "href": "https://www.eurojust.europa.eu/news/western-balkans-and-latin-american-prosecutors-meet-dominican-republic-fourth-time-strengthen"
-        }
-      ],
-      "link": "https://www.eurojust.europa.eu/news/western-balkans-and-latin-american-prosecutors-meet-dominican-republic-fourth-time-strengthen",
-      "field_list_image": "https://www.eurojust.europa.eu/sites/default/files/assets/images/wbcj-santo-domingo-family-pic.jpg",
-      "field_list_image_1": "Participants of the meeting",
-      "summary": "Forty-eight prosecutors from the Western Balkans and Latin America gathered in Santo Domingo, Dominican Republic, from 30 November to 2 December 2026 for the fourth meeting on enhancing cross-border cooperation between Western Balkans and Latin American Prosecutors* in the area of organised crime.",
-      "summary_detail": {
-        "type": "text/html",
-        "language": "en",
-        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
-        "value": "Forty-eight prosecutors from the Western Balkans and Latin America gathered in Santo Domingo, Dominican Republic, from 30 November to 2 December 2026 for the fourth meeting on enhancing cross-border cooperation between Western Balkans and Latin American Prosecutors* in the area of organised crime."
-      },
-      "content": [
-        {
-          "type": "application/xhtml+xml",
-          "language": "en",
-          "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
-          "value": "Following successful meetings held in Lima in February 2025, at Eurojust in December 2025 and in Lisbon in June 2026, the event was jointly initiated and organised by the Western Balkans Criminal Justice (WBCJ) Project and the EL PACCTO 2.0 programme with the aim to strengthen judicial cooperation, build trust and foster direct operational links between prosecutors from the two regions.Prosecutors from the Western Balkans and Latin America exchanged experiences, discussed common challenges and explored opportunities for enhanced cooperation in tackling organised crime, drug trafficking, money\u2026"
-        }
-      ],
-      "published": "Fri, 04 Dec 2026 13:00:00 +0100",
-      "published_parsed": [
-        2026,
-        12,
-        4,
-        12,
-        0,
-        0,
-        4,
-        338,
-        0
-      ],
-      "id": "d4eef7d5-f0e3-4b11-b23b-e0e9cbb3f88f",
-      "guidislink": false,
-      "tags": [
-        {
-          "term": "WB CRIM JUST",
-          "scheme": "Projects",
-          "label": null
-        }
-      ]
-    },
-    {
       "title": "English Channel migrant smugglers arrested during international operation",
       "title_detail": {
         "type": "text/plain",
@@ -547,6 +567,61 @@
         {
           "term": "United Kingdom",
           "scheme": "Third states",
+          "label": null
+        }
+      ]
+    },
+    {
+      "title": "Western Balkans and Latin American prosecutors meet in the Dominican Republic for the fourth time to strengthen cooperation in the fight against organised crime",
+      "title_detail": {
+        "type": "text/plain",
+        "language": "en",
+        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
+        "value": "Western Balkans and Latin American prosecutors meet in the Dominican Republic for the fourth time to strengthen cooperation in the fight against organised crime"
+      },
+      "links": [
+        {
+          "rel": "alternate",
+          "type": "text/html",
+          "href": "https://www.eurojust.europa.eu/news/western-balkans-and-latin-american-prosecutors-meet-dominican-republic-fourth-time-strengthen"
+        }
+      ],
+      "link": "https://www.eurojust.europa.eu/news/western-balkans-and-latin-american-prosecutors-meet-dominican-republic-fourth-time-strengthen",
+      "field_list_image": "https://www.eurojust.europa.eu/sites/default/files/assets/images/wbcj-santo-domingo-family-pic.jpg",
+      "field_list_image_1": "Participants of the meeting",
+      "summary": "Forty-eight prosecutors from the Western Balkans and Latin America gathered in Santo Domingo, Dominican Republic, from 30 November to 2 December 2026 for the fourth meeting on enhancing cross-border cooperation between Western Balkans and Latin American Prosecutors* in the area of organised crime.",
+      "summary_detail": {
+        "type": "text/html",
+        "language": "en",
+        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
+        "value": "Forty-eight prosecutors from the Western Balkans and Latin America gathered in Santo Domingo, Dominican Republic, from 30 November to 2 December 2026 for the fourth meeting on enhancing cross-border cooperation between Western Balkans and Latin American Prosecutors* in the area of organised crime."
+      },
+      "content": [
+        {
+          "type": "application/xhtml+xml",
+          "language": "en",
+          "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
+          "value": "Following successful meetings held in Lima in February 2025, at Eurojust in December 2025 and in Lisbon in June 2026, the event was jointly initiated and organised by the Western Balkans Criminal Justice (WBCJ) Project and the EL PACCTO 2.0 programme with the aim to strengthen judicial cooperation, build trust and foster direct operational links between prosecutors from the two regions.Prosecutors from the Western Balkans and Latin America exchanged experiences, discussed common challenges and explored opportunities for enhanced cooperation in tackling organised crime, drug trafficking, money\u2026"
+        }
+      ],
+      "published": "Fri, 04 Dec 2026 13:00:00 +0100",
+      "published_parsed": [
+        2026,
+        12,
+        4,
+        12,
+        0,
+        0,
+        4,
+        338,
+        0
+      ],
+      "id": "d4eef7d5-f0e3-4b11-b23b-e0e9cbb3f88f",
+      "guidislink": false,
+      "tags": [
+        {
+          "term": "WB CRIM JUST",
+          "scheme": "Projects",
           "label": null
         }
       ]
@@ -697,66 +772,6 @@
       ]
     },
     {
-      "title": "Third edition of WBCJ Winter Academy on judicial cooperation tackles environmental crime",
-      "title_detail": {
-        "type": "text/plain",
-        "language": "en",
-        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
-        "value": "Third edition of WBCJ Winter Academy on judicial cooperation tackles environmental crime"
-      },
-      "links": [
-        {
-          "rel": "alternate",
-          "type": "text/html",
-          "href": "https://www.eurojust.europa.eu/news/third-edition-wbcj-winter-academy-judicial-cooperation-tackles-environmental-crime"
-        }
-      ],
-      "link": "https://www.eurojust.europa.eu/news/third-edition-wbcj-winter-academy-judicial-cooperation-tackles-environmental-crime",
-      "field_list_image": "https://www.eurojust.europa.eu/sites/default/files/assets/images/third-edition-of-wbcj-winter-academy-on-judicial-cooperation-tackles-environmental-crime.jpg",
-      "field_list_image_1": "Third edition of WBCJ Winter Academy on judicial cooperation tackles environmental crime",
-      "summary": "The Western Balkans Criminal Justice Project (WBCJ), held the third edition of the Winter Academy on Judicial Cooperation in the Fight Against Organised Crime from 24 to 27 November 2026 in Athens. The meeting was supported by the JITs Network Secretariat at Eurojust. The annual training programme brought together entry-level prosecutors and judges from the Albania, Bosnia and Herzegovina, Montenegro, Kosovo*, North Macedonia and Serbia to strengthen their knowledge of judicial cooperation in cross-border criminal cases.",
-      "summary_detail": {
-        "type": "text/html",
-        "language": "en",
-        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
-        "value": "The Western Balkans Criminal Justice Project (WBCJ), held the third edition of the Winter Academy on Judicial Cooperation in the Fight Against Organised Crime from 24 to 27 November 2026 in Athens. The meeting was supported by the JITs Network Secretariat at Eurojust. The annual training programme brought together entry-level prosecutors and judges from the Albania, Bosnia and Herzegovina, Montenegro, Kosovo*, North Macedonia and Serbia to strengthen their knowledge of judicial cooperation in cross-border criminal cases."
-      },
-      "content": [
-        {
-          "type": "application/xhtml+xml",
-          "language": "en",
-          "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
-          "value": "Following previous editions that focused on cybercrime, online fraud and e-evidence (2024), and money laundering and asset recovery (2025), this year's Academy addressed environmental crime and the challenges it poses to national authorities and international judicial cooperation.Over four days, participants explored how judicial cooperation tools and instruments, such as Joint investigation teams (JITs), can be used to tackle environmental crime and related forms of serious and organised crime, with sessions covering illegal waste trafficking, illegal logging, wildlife trafficking and the\u2026"
-        }
-      ],
-      "published": "Fri, 27 Nov 2026 13:00:00 +0100",
-      "published_parsed": [
-        2026,
-        11,
-        27,
-        12,
-        0,
-        0,
-        4,
-        331,
-        0
-      ],
-      "id": "7db39a6e-9121-464e-8903-f4ecc05a1791",
-      "guidislink": false,
-      "tags": [
-        {
-          "term": "JITs Network",
-          "scheme": "Partner",
-          "label": null
-        },
-        {
-          "term": "WB CRIM JUST",
-          "scheme": "Projects",
-          "label": null
-        }
-      ]
-    },
-    {
       "title": "European Judicial Cybercrime Network holds 21st plenary meeting on digital evidence in a changing landscape",
       "title_detail": {
         "type": "text/plain",
@@ -812,6 +827,66 @@
         {
           "term": "EJOCN",
           "scheme": "Partner",
+          "label": null
+        }
+      ]
+    },
+    {
+      "title": "Third edition of WBCJ Winter Academy on judicial cooperation tackles environmental crime",
+      "title_detail": {
+        "type": "text/plain",
+        "language": "en",
+        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
+        "value": "Third edition of WBCJ Winter Academy on judicial cooperation tackles environmental crime"
+      },
+      "links": [
+        {
+          "rel": "alternate",
+          "type": "text/html",
+          "href": "https://www.eurojust.europa.eu/news/third-edition-wbcj-winter-academy-judicial-cooperation-tackles-environmental-crime"
+        }
+      ],
+      "link": "https://www.eurojust.europa.eu/news/third-edition-wbcj-winter-academy-judicial-cooperation-tackles-environmental-crime",
+      "field_list_image": "https://www.eurojust.europa.eu/sites/default/files/assets/images/third-edition-of-wbcj-winter-academy-on-judicial-cooperation-tackles-environmental-crime.jpg",
+      "field_list_image_1": "Third edition of WBCJ Winter Academy on judicial cooperation tackles environmental crime",
+      "summary": "The Western Balkans Criminal Justice Project (WBCJ), held the third edition of the Winter Academy on Judicial Cooperation in the Fight Against Organised Crime from 24 to 27 November 2026 in Athens. The meeting was supported by the JITs Network Secretariat at Eurojust. The annual training programme brought together entry-level prosecutors and judges from the Albania, Bosnia and Herzegovina, Montenegro, Kosovo*, North Macedonia and Serbia to strengthen their knowledge of judicial cooperation in cross-border criminal cases.",
+      "summary_detail": {
+        "type": "text/html",
+        "language": "en",
+        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
+        "value": "The Western Balkans Criminal Justice Project (WBCJ), held the third edition of the Winter Academy on Judicial Cooperation in the Fight Against Organised Crime from 24 to 27 November 2026 in Athens. The meeting was supported by the JITs Network Secretariat at Eurojust. The annual training programme brought together entry-level prosecutors and judges from the Albania, Bosnia and Herzegovina, Montenegro, Kosovo*, North Macedonia and Serbia to strengthen their knowledge of judicial cooperation in cross-border criminal cases."
+      },
+      "content": [
+        {
+          "type": "application/xhtml+xml",
+          "language": "en",
+          "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
+          "value": "Following previous editions that focused on cybercrime, online fraud and e-evidence (2024), and money laundering and asset recovery (2025), this year's Academy addressed environmental crime and the challenges it poses to national authorities and international judicial cooperation.Over four days, participants explored how judicial cooperation tools and instruments, such as Joint investigation teams (JITs), can be used to tackle environmental crime and related forms of serious and organised crime, with sessions covering illegal waste trafficking, illegal logging, wildlife trafficking and the\u2026"
+        }
+      ],
+      "published": "Fri, 27 Nov 2026 13:00:00 +0100",
+      "published_parsed": [
+        2026,
+        11,
+        27,
+        12,
+        0,
+        0,
+        4,
+        331,
+        0
+      ],
+      "id": "7db39a6e-9121-464e-8903-f4ecc05a1791",
+      "guidislink": false,
+      "tags": [
+        {
+          "term": "JITs Network",
+          "scheme": "Partner",
+          "label": null
+        },
+        {
+          "term": "WB CRIM JUST",
+          "scheme": "Projects",
           "label": null
         }
       ]
@@ -2220,6 +2295,71 @@
       ]
     },
     {
+      "title": "WBCJ and SIRIUS projects hold joint workshop on access to electronic evidence in the Western Balkans",
+      "title_detail": {
+        "type": "text/plain",
+        "language": "en",
+        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
+        "value": "WBCJ and SIRIUS projects hold joint workshop on access to electronic evidence in the Western Balkans"
+      },
+      "links": [
+        {
+          "rel": "alternate",
+          "type": "text/html",
+          "href": "https://www.eurojust.europa.eu/news/wbcj-and-sirius-projects-hold-joint-workshop-access-electronic-evidence-western-balkans"
+        }
+      ],
+      "link": "https://www.eurojust.europa.eu/news/wbcj-and-sirius-projects-hold-joint-workshop-access-electronic-evidence-western-balkans",
+      "field_list_image": "https://www.eurojust.europa.eu/sites/default/files/assets/images/budva-main.png",
+      "field_list_image_1": "westen balkans meeting on sirius",
+      "summary": "On 8-9 October 2026, the Western Balkans Criminal Justice (WBCJ) Project and the SIRIUS Project, both implemented by Eurojust, organised a workshop in Montenegro on cross-border access to electronic evidence held by service providers, bringing together prosecutors and competent authorities from the six Western Balkan partners.",
+      "summary_detail": {
+        "type": "text/html",
+        "language": "en",
+        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
+        "value": "On 8-9 October 2026, the Western Balkans Criminal Justice (WBCJ) Project and the SIRIUS Project, both implemented by Eurojust, organised a workshop in Montenegro on cross-border access to electronic evidence held by service providers, bringing together prosecutors and competent authorities from the six Western Balkan partners."
+      },
+      "content": [
+        {
+          "type": "application/xhtml+xml",
+          "language": "en",
+          "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
+          "value": "The workshop focused on the legal and operational challenges involved in accessing electronic evidence in cross-border criminal investigations. The discussions addressed the different stages of obtaining data, from identifying relevant information and preserving data to requesting its disclosure through appropriate cooperation channels.Building on the experience and resources developed by the SIRIUS Project, the workshop combined expert presentations, including from Rakuten, Japan, practical discussions and case-based exercises. Sessions covered different modalities for obtaining electronic\u2026"
+        }
+      ],
+      "published": "Mon, 12 Oct 2026 14:00:00 +0200",
+      "published_parsed": [
+        2026,
+        10,
+        12,
+        12,
+        0,
+        0,
+        0,
+        285,
+        0
+      ],
+      "id": "fe903c3a-ee51-4508-a548-e3cab6820f73",
+      "guidislink": false,
+      "tags": [
+        {
+          "term": "Third countries",
+          "scheme": "Partner",
+          "label": null
+        },
+        {
+          "term": "Sirius",
+          "scheme": "Projects",
+          "label": null
+        },
+        {
+          "term": "WB CRIM JUST",
+          "scheme": "Projects",
+          "label": null
+        }
+      ]
+    },
+    {
       "title": "OCG brought to justice in complex murder and kidnapping case supported by Eurojust",
       "title_detail": {
         "type": "text/plain",
@@ -2295,61 +2435,56 @@
       ]
     },
     {
-      "title": "WBCJ and SIRIUS projects hold joint workshop on access to electronic evidence in the Western Balkans",
+      "title": "Practitioners from the Western Balkans, Moldova and Ukraine join training on financial investigations and asset recovery",
       "title_detail": {
         "type": "text/plain",
         "language": "en",
         "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
-        "value": "WBCJ and SIRIUS projects hold joint workshop on access to electronic evidence in the Western Balkans"
+        "value": "Practitioners from the Western Balkans, Moldova and Ukraine join training on financial investigations and asset recovery"
       },
       "links": [
         {
           "rel": "alternate",
           "type": "text/html",
-          "href": "https://www.eurojust.europa.eu/news/wbcj-and-sirius-projects-hold-joint-workshop-access-electronic-evidence-western-balkans"
+          "href": "https://www.eurojust.europa.eu/news/practitioners-western-balkans-moldova-and-ukraine-join-training"
         }
       ],
-      "link": "https://www.eurojust.europa.eu/news/wbcj-and-sirius-projects-hold-joint-workshop-access-electronic-evidence-western-balkans",
-      "field_list_image": "https://www.eurojust.europa.eu/sites/default/files/assets/images/budva-main.png",
-      "field_list_image_1": "westen balkans meeting on sirius",
-      "summary": "On 8-9 October 2026, the Western Balkans Criminal Justice (WBCJ) Project and the SIRIUS Project, both implemented by Eurojust, organised a workshop in Montenegro on cross-border access to electronic evidence held by service providers, bringing together prosecutors and competent authorities from the six Western Balkan partners.",
+      "link": "https://www.eurojust.europa.eu/news/practitioners-western-balkans-moldova-and-ukraine-join-training",
+      "field_list_image": "https://www.eurojust.europa.eu/sites/default/files/assets/images/enm.png",
+      "field_list_image_1": "Speakers at event",
+      "summary": "From 5\u20139 October 2026, the Western Balkans Criminal Justice (WBCJ) Project at Eurojust, in cooperation with the TOPCOP and EU4FAST projects, supported the participation of prosecutors and judges from the Western Balkans in a training on financial investigations and asset recovery held at the French School of the Magistrate in Paris.",
       "summary_detail": {
         "type": "text/html",
         "language": "en",
         "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
-        "value": "On 8-9 October 2026, the Western Balkans Criminal Justice (WBCJ) Project and the SIRIUS Project, both implemented by Eurojust, organised a workshop in Montenegro on cross-border access to electronic evidence held by service providers, bringing together prosecutors and competent authorities from the six Western Balkan partners."
+        "value": "From 5\u20139 October 2026, the Western Balkans Criminal Justice (WBCJ) Project at Eurojust, in cooperation with the TOPCOP and EU4FAST projects, supported the participation of prosecutors and judges from the Western Balkans in a training on financial investigations and asset recovery held at the French School of the Magistrate in Paris."
       },
       "content": [
         {
           "type": "application/xhtml+xml",
           "language": "en",
           "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
-          "value": "The workshop focused on the legal and operational challenges involved in accessing electronic evidence in cross-border criminal investigations. The discussions addressed the different stages of obtaining data, from identifying relevant information and preserving data to requesting its disclosure through appropriate cooperation channels.Building on the experience and resources developed by the SIRIUS Project, the workshop combined expert presentations, including from Rakuten, Japan, practical discussions and case-based exercises. Sessions covered different modalities for obtaining electronic\u2026"
+          "value": "The training, co-led by a French magistrate and an investigative journalist specialising in financial crime, brought together practitioners from the Western Balkans, Moldova and Ukraine to strengthen their practical knowledge of financial investigations, asset tracing and recovery, and international judicial cooperation in cases involving organised crime, corruption and other serious criminal offences.Through expert presentations, case studies, practical exercises and exchanges among practitioners, participants explored a wide range of topics, including financial intelligence and its judicial\u2026"
         }
       ],
-      "published": "Mon, 12 Oct 2026 14:00:00 +0200",
+      "published": "Fri, 09 Oct 2026 14:00:00 +0200",
       "published_parsed": [
         2026,
         10,
+        9,
         12,
-        12,
         0,
         0,
-        0,
-        285,
+        4,
+        282,
         0
       ],
-      "id": "fe903c3a-ee51-4508-a548-e3cab6820f73",
+      "id": "9a0387a3-bd9a-4556-9ae1-ebc9a3bc143d",
       "guidislink": false,
       "tags": [
         {
           "term": "Third countries",
           "scheme": "Partner",
-          "label": null
-        },
-        {
-          "term": "Sirius",
-          "scheme": "Projects",
           "label": null
         },
         {
@@ -2415,66 +2550,6 @@
         {
           "term": "Money laundering",
           "scheme": "Crime type",
-          "label": null
-        }
-      ]
-    },
-    {
-      "title": "Practitioners from the Western Balkans, Moldova and Ukraine join training on financial investigations and asset recovery",
-      "title_detail": {
-        "type": "text/plain",
-        "language": "en",
-        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
-        "value": "Practitioners from the Western Balkans, Moldova and Ukraine join training on financial investigations and asset recovery"
-      },
-      "links": [
-        {
-          "rel": "alternate",
-          "type": "text/html",
-          "href": "https://www.eurojust.europa.eu/news/practitioners-western-balkans-moldova-and-ukraine-join-training"
-        }
-      ],
-      "link": "https://www.eurojust.europa.eu/news/practitioners-western-balkans-moldova-and-ukraine-join-training",
-      "field_list_image": "https://www.eurojust.europa.eu/sites/default/files/assets/images/enm.png",
-      "field_list_image_1": "Speakers at event",
-      "summary": "From 5\u20139 October 2026, the Western Balkans Criminal Justice (WBCJ) Project at Eurojust, in cooperation with the TOPCOP and EU4FAST projects, supported the participation of prosecutors and judges from the Western Balkans in a training on financial investigations and asset recovery held at the French School of the Magistrate in Paris.",
-      "summary_detail": {
-        "type": "text/html",
-        "language": "en",
-        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
-        "value": "From 5\u20139 October 2026, the Western Balkans Criminal Justice (WBCJ) Project at Eurojust, in cooperation with the TOPCOP and EU4FAST projects, supported the participation of prosecutors and judges from the Western Balkans in a training on financial investigations and asset recovery held at the French School of the Magistrate in Paris."
-      },
-      "content": [
-        {
-          "type": "application/xhtml+xml",
-          "language": "en",
-          "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
-          "value": "The training, co-led by a French magistrate and an investigative journalist specialising in financial crime, brought together practitioners from the Western Balkans, Moldova and Ukraine to strengthen their practical knowledge of financial investigations, asset tracing and recovery, and international judicial cooperation in cases involving organised crime, corruption and other serious criminal offences.Through expert presentations, case studies, practical exercises and exchanges among practitioners, participants explored a wide range of topics, including financial intelligence and its judicial\u2026"
-        }
-      ],
-      "published": "Fri, 09 Oct 2026 14:00:00 +0200",
-      "published_parsed": [
-        2026,
-        10,
-        9,
-        12,
-        0,
-        0,
-        4,
-        282,
-        0
-      ],
-      "id": "9a0387a3-bd9a-4556-9ae1-ebc9a3bc143d",
-      "guidislink": false,
-      "tags": [
-        {
-          "term": "Third countries",
-          "scheme": "Partner",
-          "label": null
-        },
-        {
-          "term": "WB CRIM JUST",
-          "scheme": "Projects",
           "label": null
         }
       ]
@@ -3450,66 +3525,6 @@
         0
       ],
       "id": "26e28fd0-2f5f-4cba-b5f6-5cc9145721a8",
-      "guidislink": false,
-      "tags": [
-        {
-          "term": "Third countries",
-          "scheme": "Partner",
-          "label": null
-        },
-        {
-          "term": "WB CRIM JUST",
-          "scheme": "Projects",
-          "label": null
-        }
-      ]
-    },
-    {
-      "title": "Eurojust and EUIPO continue cooperation with WB and EaP regions against intellectual property crime",
-      "title_detail": {
-        "type": "text/plain",
-        "language": "en",
-        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
-        "value": "Eurojust and EUIPO continue cooperation with WB and EaP regions against intellectual property crime"
-      },
-      "links": [
-        {
-          "rel": "alternate",
-          "type": "text/html",
-          "href": "https://www.eurojust.europa.eu/news/eurojust-and-euipo-continue-cooperation-wb-and-eap-regions-against-intellectual-property-crime"
-        }
-      ],
-      "link": "https://www.eurojust.europa.eu/news/eurojust-and-euipo-continue-cooperation-wb-and-eap-regions-against-intellectual-property-crime",
-      "field_list_image": "https://www.eurojust.europa.eu/sites/default/files/assets/images/group-photo-eippn-workshop.png",
-      "field_list_image_1": "Group picture participants",
-      "summary": "Held with the support of the WBCJ and EU4IP projects, the meeting strengthened cooperation with practitioners from the Western Balkans, the Eastern Partnership region and EU Member States.",
-      "summary_detail": {
-        "type": "text/html",
-        "language": "en",
-        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
-        "value": "Held with the support of the WBCJ and EU4IP projects, the meeting strengthened cooperation with practitioners from the Western Balkans, the Eastern Partnership region and EU Member States."
-      },
-      "content": [
-        {
-          "type": "application/xhtml+xml",
-          "language": "en",
-          "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
-          "value": "Building on the first edition organised in 2025, the European Union Intellectual Property Office (EUIPO), in cooperation with Eurojust through the Western Balkans Criminal Justice (WBCJ) Project, held its second joint inter-regional meeting on investigating and prosecuting intellectual property crime in Alicante, Spain. Eurojust was represented by the National Member for Germany, Jan MacLean, as Contact Point for the WBCJ Project.The meeting brought together prosecutors and practitioners from Albania, Armenia, Bosnia and Herzegovina, Kosovo*, Moldova, Montenegro, North Macedonia, Serbia,\u2026"
-        }
-      ],
-      "published": "Thu, 10 Sep 2026 14:00:00 +0200",
-      "published_parsed": [
-        2026,
-        9,
-        10,
-        12,
-        0,
-        0,
-        3,
-        253,
-        0
-      ],
-      "id": "28d2227a-db6a-40a6-9ac9-e1c66dfca720",
       "guidislink": false,
       "tags": [
         {
