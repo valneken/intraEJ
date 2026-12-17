@@ -1,6 +1,66 @@
 {
-  "timestamp": "2026-12-17 03:59:36",
+  "timestamp": "2026-12-17 12:07:23",
   "entries": [
+    {
+      "title": "Eurojust hosts first study visits on intellectual property matters in cooperation with EUIPO",
+      "title_detail": {
+        "type": "text/plain",
+        "language": "en",
+        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
+        "value": "Eurojust hosts first study visits on intellectual property matters in cooperation with EUIPO"
+      },
+      "links": [
+        {
+          "rel": "alternate",
+          "type": "text/html",
+          "href": "https://www.eurojust.europa.eu/news/eurojust-hosts-first-study-visits-intellectual-property-matters-cooperation-euipo"
+        }
+      ],
+      "link": "https://www.eurojust.europa.eu/news/eurojust-hosts-first-study-visits-intellectual-property-matters-cooperation-euipo",
+      "field_list_image": "https://www.eurojust.europa.eu/sites/default/files/assets/images/family-photo-regional-study-visit-bg-and-gr-812a720f.jpg",
+      "field_list_image_1": "group picture",
+      "summary": "Criminal justice practitioners had the opportunity to explore the European response to intellectual property (IP) crime during three study visits hosted by Eurojust in November and December. Organised in cooperation with the European Union Intellectual Property Office (EUIPO), the visits presented the activities of both agencies and their joint IP Crime Project.",
+      "summary_detail": {
+        "type": "text/html",
+        "language": "en",
+        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
+        "value": "Criminal justice practitioners had the opportunity to explore the European response to intellectual property (IP) crime during three study visits hosted by Eurojust in November and December. Organised in cooperation with the European Union Intellectual Property Office (EUIPO), the visits presented the activities of both agencies and their joint IP Crime Project."
+      },
+      "content": [
+        {
+          "type": "application/xhtml+xml",
+          "language": "en",
+          "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
+          "value": "\u276e\n                                                             \n                                                                \u276f\n                                                            \n/* Slider container */\n.photo-slider-five {\n    --speed: 0.5s;\n    --index: 0;\n    --arrow-size: 40px;\n    --arrow-offset: 12px;\n    --arrow-color: #234354;\n    position: relative;\n    width: 100%;\n    overflow: hidden;\n    overflow: clip;\n    margin-bottom: 1rem;\n    border-radius: 4px;\n    background: #fff;\n}\n/* Sliding track */\n.photo\u2026"
+        }
+      ],
+      "published": "Wed, 16 Dec 2026 13:00:00 +0100",
+      "published_parsed": [
+        2026,
+        12,
+        16,
+        12,
+        0,
+        0,
+        2,
+        350,
+        0
+      ],
+      "id": "50275a94-3d5c-4f68-b9f0-2e4b8697bf9e",
+      "guidislink": false,
+      "tags": [
+        {
+          "term": "Intellectual property crimes",
+          "scheme": "Crime type",
+          "label": null
+        },
+        {
+          "term": "IPC Project",
+          "scheme": "Projects",
+          "label": null
+        }
+      ]
+    },
     {
       "title": "Targeted action against Akira: a global ransomware threat",
       "title_detail": {
@@ -492,61 +552,6 @@
       ]
     },
     {
-      "title": "SIRIUS Annual Conference strengthens global cooperation and launches new platform",
-      "title_detail": {
-        "type": "text/plain",
-        "language": "en",
-        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
-        "value": "SIRIUS Annual Conference strengthens global cooperation and launches new platform"
-      },
-      "links": [
-        {
-          "rel": "alternate",
-          "type": "text/html",
-          "href": "https://www.eurojust.europa.eu/news/sirius-annual-conference-strengthens-global-cooperation-and-launches-new-platform"
-        }
-      ],
-      "link": "https://www.eurojust.europa.eu/news/sirius-annual-conference-strengthens-global-cooperation-and-launches-new-platform",
-      "field_list_image": "https://www.eurojust.europa.eu/sites/default/files/assets/images/20261201-sirius-conference-3-2.jpg",
-      "field_list_image_1": "SIRIUS Global Platform was launched by Eurojust President Michael Schmid and Deputy Executive Director of Europol, Jean-Philippe Lecouffe",
-      "summary": "The eighth SIRIUS Annual Conference connected 50 representatives from authorities worldwide, alongside 18 service providers. The two-day conference provided a unique platform for dialogue to explore the latest legal frameworks for lawful access to electronic evidence. The new SIRIUS Global Platform was launched by Eurojust President Michael Schmid and Deputy Executive Director of Europol, Jean-Philippe Lecouffe.",
-      "summary_detail": {
-        "type": "text/html",
-        "language": "en",
-        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
-        "value": "The eighth SIRIUS Annual Conference connected 50 representatives from authorities worldwide, alongside 18 service providers. The two-day conference provided a unique platform for dialogue to explore the latest legal frameworks for lawful access to electronic evidence. The new SIRIUS Global Platform was launched by Eurojust President Michael Schmid and Deputy Executive Director of Europol, Jean-Philippe Lecouffe."
-      },
-      "content": [
-        {
-          "type": "application/xhtml+xml",
-          "language": "en",
-          "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
-          "value": "The SIRIUS project, co-implemented by Eurojust and Europol fosters cooperation between EU and non-EU countries and services providers in the field of electronic evidence. Due to the expanded geographical scope of the project, representatives from judicial authorities and law enforcement from Latin America, Asia, Africa and the Western Balkans were invited to the project\u2019s annual conference.The new SIRIUS Global Platform is a restricted space designed to share project resources and facilitate engagement and cooperation with SIRIUS stakeholders worldwide.During the conference, participants\u2026"
-        }
-      ],
-      "published": "Wed, 02 Dec 2026 13:00:00 +0100",
-      "published_parsed": [
-        2026,
-        12,
-        2,
-        12,
-        0,
-        0,
-        2,
-        336,
-        0
-      ],
-      "id": "4a45daee-866e-4f6a-af63-3af26dbe746a",
-      "guidislink": false,
-      "tags": [
-        {
-          "term": "Sirius",
-          "scheme": "Projects",
-          "label": null
-        }
-      ]
-    },
-    {
       "title": "Authorities target EUR 153 million VAT fraud scheme: 19 arrests",
       "title_detail": {
         "type": "text/plain",
@@ -632,6 +637,61 @@
         {
           "term": "Europol",
           "scheme": "Partner",
+          "label": null
+        }
+      ]
+    },
+    {
+      "title": "SIRIUS Annual Conference strengthens global cooperation and launches new platform",
+      "title_detail": {
+        "type": "text/plain",
+        "language": "en",
+        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
+        "value": "SIRIUS Annual Conference strengthens global cooperation and launches new platform"
+      },
+      "links": [
+        {
+          "rel": "alternate",
+          "type": "text/html",
+          "href": "https://www.eurojust.europa.eu/news/sirius-annual-conference-strengthens-global-cooperation-and-launches-new-platform"
+        }
+      ],
+      "link": "https://www.eurojust.europa.eu/news/sirius-annual-conference-strengthens-global-cooperation-and-launches-new-platform",
+      "field_list_image": "https://www.eurojust.europa.eu/sites/default/files/assets/images/20261201-sirius-conference-3-2.jpg",
+      "field_list_image_1": "SIRIUS Global Platform was launched by Eurojust President Michael Schmid and Deputy Executive Director of Europol, Jean-Philippe Lecouffe",
+      "summary": "The eighth SIRIUS Annual Conference connected 50 representatives from authorities worldwide, alongside 18 service providers. The two-day conference provided a unique platform for dialogue to explore the latest legal frameworks for lawful access to electronic evidence. The new SIRIUS Global Platform was launched by Eurojust President Michael Schmid and Deputy Executive Director of Europol, Jean-Philippe Lecouffe.",
+      "summary_detail": {
+        "type": "text/html",
+        "language": "en",
+        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
+        "value": "The eighth SIRIUS Annual Conference connected 50 representatives from authorities worldwide, alongside 18 service providers. The two-day conference provided a unique platform for dialogue to explore the latest legal frameworks for lawful access to electronic evidence. The new SIRIUS Global Platform was launched by Eurojust President Michael Schmid and Deputy Executive Director of Europol, Jean-Philippe Lecouffe."
+      },
+      "content": [
+        {
+          "type": "application/xhtml+xml",
+          "language": "en",
+          "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
+          "value": "The SIRIUS project, co-implemented by Eurojust and Europol fosters cooperation between EU and non-EU countries and services providers in the field of electronic evidence. Due to the expanded geographical scope of the project, representatives from judicial authorities and law enforcement from Latin America, Asia, Africa and the Western Balkans were invited to the project\u2019s annual conference.The new SIRIUS Global Platform is a restricted space designed to share project resources and facilitate engagement and cooperation with SIRIUS stakeholders worldwide.During the conference, participants\u2026"
+        }
+      ],
+      "published": "Wed, 02 Dec 2026 13:00:00 +0100",
+      "published_parsed": [
+        2026,
+        12,
+        2,
+        12,
+        0,
+        0,
+        2,
+        336,
+        0
+      ],
+      "id": "4a45daee-866e-4f6a-af63-3af26dbe746a",
+      "guidislink": false,
+      "tags": [
+        {
+          "term": "Sirius",
+          "scheme": "Projects",
           "label": null
         }
       ]
@@ -947,6 +1007,66 @@
       ]
     },
     {
+      "title": "Practitioners exchange expertise on the response to evolving threats at Eurojust\u2019s annual counter-terrorism meeting",
+      "title_detail": {
+        "type": "text/plain",
+        "language": "en",
+        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
+        "value": "Practitioners exchange expertise on the response to evolving threats at Eurojust\u2019s annual counter-terrorism meeting"
+      },
+      "links": [
+        {
+          "rel": "alternate",
+          "type": "text/html",
+          "href": "https://www.eurojust.europa.eu/news/practitioners-exchange-expertise-response-evolving-threats-eurojusts-annual-counter-terrorism"
+        }
+      ],
+      "link": "https://www.eurojust.europa.eu/news/practitioners-exchange-expertise-response-evolving-threats-eurojusts-annual-counter-terrorism",
+      "field_list_image": "https://www.eurojust.europa.eu/sites/default/files/assets/images/shutterstock-2436082839.png",
+      "field_list_image_1": "shutterstock image",
+      "summary": "On 17-18 November 2026, specialised prosecutors and other experts from 34 countries, along with representatives of EU institutions, gathered at Eurojust for its annual meeting on counter-terrorism.",
+      "summary_detail": {
+        "type": "text/html",
+        "language": "en",
+        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
+        "value": "On 17-18 November 2026, specialised prosecutors and other experts from 34 countries, along with representatives of EU institutions, gathered at Eurojust for its annual meeting on counter-terrorism."
+      },
+      "content": [
+        {
+          "type": "application/xhtml+xml",
+          "language": "en",
+          "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
+          "value": "Among the key topics this year was the new dynamics of terrorism and how to respond to evolving threats. Participants also discussed the challenges surrounding the legal qualification of complex and blurred cases. They also examined the links between terrorism and the Incel movement, as well as the emerging threat posed by nihilistic violent extremist networks.The meeting was opened by Mr Michael Schmid, President of Eurojust, and Mr Baudouin Thouvenot, National Member for France and Chair of the Eurojust Counter-Terrorism Team. Representatives of the Office of the EU Counter-Terrorism\u2026"
+        }
+      ],
+      "published": "Wed, 18 Nov 2026 13:00:00 +0100",
+      "published_parsed": [
+        2026,
+        11,
+        18,
+        12,
+        0,
+        0,
+        2,
+        322,
+        0
+      ],
+      "id": "a70e192f-189a-423e-9cf6-95e298f5602f",
+      "guidislink": false,
+      "tags": [
+        {
+          "term": "Terrorism",
+          "scheme": "Crime type",
+          "label": null
+        },
+        {
+          "term": "Counter-terrorism register",
+          "scheme": "Eurojust Tools",
+          "label": null
+        }
+      ]
+    },
+    {
       "title": "Breakthrough in case of mass bomb threats against schools in the Czech Republic, Slovakia and Latvia \u2013 suspect detained",
       "title_detail": {
         "type": "text/plain",
@@ -1017,66 +1137,6 @@
         {
           "term": "Ukraine",
           "scheme": "Third states",
-          "label": null
-        }
-      ]
-    },
-    {
-      "title": "Practitioners exchange expertise on the response to evolving threats at Eurojust\u2019s annual counter-terrorism meeting",
-      "title_detail": {
-        "type": "text/plain",
-        "language": "en",
-        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
-        "value": "Practitioners exchange expertise on the response to evolving threats at Eurojust\u2019s annual counter-terrorism meeting"
-      },
-      "links": [
-        {
-          "rel": "alternate",
-          "type": "text/html",
-          "href": "https://www.eurojust.europa.eu/news/practitioners-exchange-expertise-response-evolving-threats-eurojusts-annual-counter-terrorism"
-        }
-      ],
-      "link": "https://www.eurojust.europa.eu/news/practitioners-exchange-expertise-response-evolving-threats-eurojusts-annual-counter-terrorism",
-      "field_list_image": "https://www.eurojust.europa.eu/sites/default/files/assets/images/shutterstock-2436082839.png",
-      "field_list_image_1": "shutterstock image",
-      "summary": "On 17-18 November 2026, specialised prosecutors and other experts from 34 countries, along with representatives of EU institutions, gathered at Eurojust for its annual meeting on counter-terrorism.",
-      "summary_detail": {
-        "type": "text/html",
-        "language": "en",
-        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
-        "value": "On 17-18 November 2026, specialised prosecutors and other experts from 34 countries, along with representatives of EU institutions, gathered at Eurojust for its annual meeting on counter-terrorism."
-      },
-      "content": [
-        {
-          "type": "application/xhtml+xml",
-          "language": "en",
-          "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
-          "value": "Among the key topics this year was the new dynamics of terrorism and how to respond to evolving threats. Participants also discussed the challenges surrounding the legal qualification of complex and blurred cases. They also examined the links between terrorism and the Incel movement, as well as the emerging threat posed by nihilistic violent extremist networks.The meeting was opened by Mr Michael Schmid, President of Eurojust, and Mr Baudouin Thouvenot, National Member for France and Chair of the Eurojust Counter-Terrorism Team. Representatives of the Office of the EU Counter-Terrorism\u2026"
-        }
-      ],
-      "published": "Wed, 18 Nov 2026 13:00:00 +0100",
-      "published_parsed": [
-        2026,
-        11,
-        18,
-        12,
-        0,
-        0,
-        2,
-        322,
-        0
-      ],
-      "id": "a70e192f-189a-423e-9cf6-95e298f5602f",
-      "guidislink": false,
-      "tags": [
-        {
-          "term": "Terrorism",
-          "scheme": "Crime type",
-          "label": null
-        },
-        {
-          "term": "Counter-terrorism register",
-          "scheme": "Eurojust Tools",
           "label": null
         }
       ]
@@ -1462,6 +1522,76 @@
       ]
     },
     {
+      "title": "Eurojust-supported investigation shuts down cross-border human trafficking ring",
+      "title_detail": {
+        "type": "text/plain",
+        "language": "en",
+        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
+        "value": "Eurojust-supported investigation shuts down cross-border human trafficking ring"
+      },
+      "links": [
+        {
+          "rel": "alternate",
+          "type": "text/html",
+          "href": "https://www.eurojust.europa.eu/news/eurojust-supported-investigation-shuts-down-cross-border-human-trafficking-ring"
+        }
+      ],
+      "link": "https://www.eurojust.europa.eu/news/eurojust-supported-investigation-shuts-down-cross-border-human-trafficking-ring",
+      "field_list_image": "https://www.eurojust.europa.eu/sites/default/files/assets/images/ro-de-thb-pr-6.11.26.jpg",
+      "field_list_image_1": "Hand",
+      "summary": "With the support of Eurojust, Romanian and German authorities have taken action against a criminal network suspected of trafficking women for sexual exploitation in Germany. Seven suspects were apprehended during an action day on 22 October 2026, with 20 properties searched across both countries. Further arrests were conducted at a later date in follow up to the initial action day. Eurojust supported a joint investigation team that enabled the authorities to gather evidence of the cross-border criminal activity.",
+      "summary_detail": {
+        "type": "text/html",
+        "language": "en",
+        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
+        "value": "With the support of Eurojust, Romanian and German authorities have taken action against a criminal network suspected of trafficking women for sexual exploitation in Germany. Seven suspects were apprehended during an action day on 22 October 2026, with 20 properties searched across both countries. Further arrests were conducted at a later date in follow up to the initial action day. Eurojust supported a joint investigation team that enabled the authorities to gather evidence of the cross-border criminal activity."
+      },
+      "content": [
+        {
+          "type": "application/xhtml+xml",
+          "language": "en",
+          "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
+          "value": "The network, allegedly active since 2024 and organised around family ties, is suspected of recruiting women from disadvantaged backgrounds in Romania and transporting them to Germany, where they were forced into prostitution. Two suspects allegedly used the \u2018loverboy\u2019 method, pretending to develop romantic relationships with the women to persuade them to travel abroad. Members of the network allegedly rented properties where the victims were sexually exploited, arranged their transport and advertised their sexual services online. They then took the money earned by the victims. To avoid\u2026"
+        }
+      ],
+      "published": "Fri, 06 Nov 2026 13:00:00 +0100",
+      "published_parsed": [
+        2026,
+        11,
+        6,
+        12,
+        0,
+        0,
+        4,
+        310,
+        0
+      ],
+      "id": "d43c1ff7-3a4c-4a26-b2a4-ca9b6cd4a36d",
+      "guidislink": false,
+      "tags": [
+        {
+          "term": "Trafficking in human beings",
+          "scheme": "Crime type",
+          "label": null
+        },
+        {
+          "term": "Germany",
+          "scheme": "Member State",
+          "label": null
+        },
+        {
+          "term": "Romania",
+          "scheme": "Member State",
+          "label": null
+        },
+        {
+          "term": "Europol",
+          "scheme": "Partner",
+          "label": null
+        }
+      ]
+    },
+    {
       "title": "Investigation into large-scale theft of freight shipments containing consumer goods",
       "title_detail": {
         "type": "text/plain",
@@ -1542,76 +1672,6 @@
         {
           "term": "Romania",
           "scheme": "Member State",
-          "label": null
-        }
-      ]
-    },
-    {
-      "title": "Eurojust-supported investigation shuts down cross-border human trafficking ring",
-      "title_detail": {
-        "type": "text/plain",
-        "language": "en",
-        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
-        "value": "Eurojust-supported investigation shuts down cross-border human trafficking ring"
-      },
-      "links": [
-        {
-          "rel": "alternate",
-          "type": "text/html",
-          "href": "https://www.eurojust.europa.eu/news/eurojust-supported-investigation-shuts-down-cross-border-human-trafficking-ring"
-        }
-      ],
-      "link": "https://www.eurojust.europa.eu/news/eurojust-supported-investigation-shuts-down-cross-border-human-trafficking-ring",
-      "field_list_image": "https://www.eurojust.europa.eu/sites/default/files/assets/images/ro-de-thb-pr-6.11.26.jpg",
-      "field_list_image_1": "Hand",
-      "summary": "With the support of Eurojust, Romanian and German authorities have taken action against a criminal network suspected of trafficking women for sexual exploitation in Germany. Seven suspects were apprehended during an action day on 22 October 2026, with 20 properties searched across both countries. Further arrests were conducted at a later date in follow up to the initial action day. Eurojust supported a joint investigation team that enabled the authorities to gather evidence of the cross-border criminal activity.",
-      "summary_detail": {
-        "type": "text/html",
-        "language": "en",
-        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
-        "value": "With the support of Eurojust, Romanian and German authorities have taken action against a criminal network suspected of trafficking women for sexual exploitation in Germany. Seven suspects were apprehended during an action day on 22 October 2026, with 20 properties searched across both countries. Further arrests were conducted at a later date in follow up to the initial action day. Eurojust supported a joint investigation team that enabled the authorities to gather evidence of the cross-border criminal activity."
-      },
-      "content": [
-        {
-          "type": "application/xhtml+xml",
-          "language": "en",
-          "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
-          "value": "The network, allegedly active since 2024 and organised around family ties, is suspected of recruiting women from disadvantaged backgrounds in Romania and transporting them to Germany, where they were forced into prostitution. Two suspects allegedly used the \u2018loverboy\u2019 method, pretending to develop romantic relationships with the women to persuade them to travel abroad. Members of the network allegedly rented properties where the victims were sexually exploited, arranged their transport and advertised their sexual services online. They then took the money earned by the victims. To avoid\u2026"
-        }
-      ],
-      "published": "Fri, 06 Nov 2026 13:00:00 +0100",
-      "published_parsed": [
-        2026,
-        11,
-        6,
-        12,
-        0,
-        0,
-        4,
-        310,
-        0
-      ],
-      "id": "d43c1ff7-3a4c-4a26-b2a4-ca9b6cd4a36d",
-      "guidislink": false,
-      "tags": [
-        {
-          "term": "Trafficking in human beings",
-          "scheme": "Crime type",
-          "label": null
-        },
-        {
-          "term": "Germany",
-          "scheme": "Member State",
-          "label": null
-        },
-        {
-          "term": "Romania",
-          "scheme": "Member State",
-          "label": null
-        },
-        {
-          "term": "Europol",
-          "scheme": "Partner",
           "label": null
         }
       ]
@@ -2300,81 +2360,6 @@
       ]
     },
     {
-      "title": "Thirteen convicted for migrant smuggling operation that led to 31 deaths in English Channel",
-      "title_detail": {
-        "type": "text/plain",
-        "language": "en",
-        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
-        "value": "Thirteen convicted for migrant smuggling operation that led to 31 deaths in English Channel"
-      },
-      "links": [
-        {
-          "rel": "alternate",
-          "type": "text/html",
-          "href": "https://www.eurojust.europa.eu/news/thirteen-convicted-migrant-smuggling-operation-led-31-deaths-english-channel"
-        }
-      ],
-      "link": "https://www.eurojust.europa.eu/news/thirteen-convicted-migrant-smuggling-operation-led-31-deaths-english-channel",
-      "field_list_image": "https://www.eurojust.europa.eu/sites/default/files/assets/images/beach-life-jacket.jpg",
-      "field_list_image_1": "beach",
-      "summary": "Thirteen members of a migrant smuggling network have been convicted in France for their involvement in a deadly attempt to cross the English Channel in November 2021, which led to the deaths of 31 people. Prison sentences of up to 10 years were imposed. Eurojust supported the investigation by setting up a joint investigation team (JIT) between the French and UK authorities and hosting several coordination meetings at the Agency.",
-      "summary_detail": {
-        "type": "text/html",
-        "language": "en",
-        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
-        "value": "Thirteen members of a migrant smuggling network have been convicted in France for their involvement in a deadly attempt to cross the English Channel in November 2021, which led to the deaths of 31 people. Prison sentences of up to 10 years were imposed. Eurojust supported the investigation by setting up a joint investigation team (JIT) between the French and UK authorities and hosting several coordination meetings at the Agency."
-      },
-      "content": [
-        {
-          "type": "application/xhtml+xml",
-          "language": "en",
-          "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
-          "value": "Thirty-three migrants were on board the overcrowded small boat when it sank in the English Channel during the night of 23 to 24 November 2021 while attempting to reach the United Kingdom. Twenty-seven people were confirmed to have drowned, while four others remain missing. Only two people survived.The investigation uncovered two structured migrant smuggling networks which worked together to organise the crossing. The smugglers were involved at different stages of the operation, including procuring and launching the boat, recruiting migrants, transporting them to the departure point and\u2026"
-        }
-      ],
-      "published": "Fri, 09 Oct 2026 14:00:00 +0200",
-      "published_parsed": [
-        2026,
-        10,
-        9,
-        12,
-        0,
-        0,
-        4,
-        282,
-        0
-      ],
-      "id": "1f159d89-c880-411f-a19b-65ec4b704090",
-      "guidislink": false,
-      "tags": [
-        {
-          "term": "Migrant smuggling",
-          "scheme": "Crime type",
-          "label": null
-        },
-        {
-          "term": "Joint investigation teams",
-          "scheme": "Judicial cooperation",
-          "label": null
-        },
-        {
-          "term": "Justice Done",
-          "scheme": "Judicial cooperation",
-          "label": null
-        },
-        {
-          "term": "France",
-          "scheme": "Member State",
-          "label": null
-        },
-        {
-          "term": "United Kingdom",
-          "scheme": "Third states",
-          "label": null
-        }
-      ]
-    },
-    {
       "title": "Eurojust focus group aims to strengthen cooperation with non-EU partners to trace and recover criminal assets",
       "title_detail": {
         "type": "text/plain",
@@ -2495,6 +2480,146 @@
       ]
     },
     {
+      "title": "Thirteen convicted for migrant smuggling operation that led to 31 deaths in English Channel",
+      "title_detail": {
+        "type": "text/plain",
+        "language": "en",
+        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
+        "value": "Thirteen convicted for migrant smuggling operation that led to 31 deaths in English Channel"
+      },
+      "links": [
+        {
+          "rel": "alternate",
+          "type": "text/html",
+          "href": "https://www.eurojust.europa.eu/news/thirteen-convicted-migrant-smuggling-operation-led-31-deaths-english-channel"
+        }
+      ],
+      "link": "https://www.eurojust.europa.eu/news/thirteen-convicted-migrant-smuggling-operation-led-31-deaths-english-channel",
+      "field_list_image": "https://www.eurojust.europa.eu/sites/default/files/assets/images/beach-life-jacket.jpg",
+      "field_list_image_1": "beach",
+      "summary": "Thirteen members of a migrant smuggling network have been convicted in France for their involvement in a deadly attempt to cross the English Channel in November 2021, which led to the deaths of 31 people. Prison sentences of up to 10 years were imposed. Eurojust supported the investigation by setting up a joint investigation team (JIT) between the French and UK authorities and hosting several coordination meetings at the Agency.",
+      "summary_detail": {
+        "type": "text/html",
+        "language": "en",
+        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
+        "value": "Thirteen members of a migrant smuggling network have been convicted in France for their involvement in a deadly attempt to cross the English Channel in November 2021, which led to the deaths of 31 people. Prison sentences of up to 10 years were imposed. Eurojust supported the investigation by setting up a joint investigation team (JIT) between the French and UK authorities and hosting several coordination meetings at the Agency."
+      },
+      "content": [
+        {
+          "type": "application/xhtml+xml",
+          "language": "en",
+          "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
+          "value": "Thirty-three migrants were on board the overcrowded small boat when it sank in the English Channel during the night of 23 to 24 November 2021 while attempting to reach the United Kingdom. Twenty-seven people were confirmed to have drowned, while four others remain missing. Only two people survived.The investigation uncovered two structured migrant smuggling networks which worked together to organise the crossing. The smugglers were involved at different stages of the operation, including procuring and launching the boat, recruiting migrants, transporting them to the departure point and\u2026"
+        }
+      ],
+      "published": "Fri, 09 Oct 2026 14:00:00 +0200",
+      "published_parsed": [
+        2026,
+        10,
+        9,
+        12,
+        0,
+        0,
+        4,
+        282,
+        0
+      ],
+      "id": "1f159d89-c880-411f-a19b-65ec4b704090",
+      "guidislink": false,
+      "tags": [
+        {
+          "term": "Migrant smuggling",
+          "scheme": "Crime type",
+          "label": null
+        },
+        {
+          "term": "Joint investigation teams",
+          "scheme": "Judicial cooperation",
+          "label": null
+        },
+        {
+          "term": "Justice Done",
+          "scheme": "Judicial cooperation",
+          "label": null
+        },
+        {
+          "term": "France",
+          "scheme": "Member State",
+          "label": null
+        },
+        {
+          "term": "United Kingdom",
+          "scheme": "Third states",
+          "label": null
+        }
+      ]
+    },
+    {
+      "title": "Bringing African stakeholders together to advance accountability for core international crimes through financial investigations",
+      "title_detail": {
+        "type": "text/plain",
+        "language": "en",
+        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
+        "value": "Bringing African stakeholders together to advance accountability for core international crimes through financial investigations"
+      },
+      "links": [
+        {
+          "rel": "alternate",
+          "type": "text/html",
+          "href": "https://www.eurojust.europa.eu/news/bringing-african-stakeholders-together-advance-accountability-core-international-crimes"
+        }
+      ],
+      "link": "https://www.eurojust.europa.eu/news/bringing-african-stakeholders-together-advance-accountability-core-international-crimes",
+      "field_list_image": "https://www.eurojust.europa.eu/sites/default/files/assets/images/bringing-african-stakeholders-together-to-advance-accountability-for-core-international-crimes-through-financial-investigations.png",
+      "field_list_image_1": "Bringing African stakeholders together to advance accountability for core international crimes through financial investigations",
+      "summary": "The National Authorities Against Impunity project of the Genocide Prosecution Network and Eurojust, in collaboration with the Wayamo Foundation, organised a two-day symposium on \u201cfinancial investigations as a tool to advance accountability for core international crimes\u201d in Mauritius on 29 and 30 September.",
+      "summary_detail": {
+        "type": "text/html",
+        "language": "en",
+        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
+        "value": "The National Authorities Against Impunity project of the Genocide Prosecution Network and Eurojust, in collaboration with the Wayamo Foundation, organised a two-day symposium on \u201cfinancial investigations as a tool to advance accountability for core international crimes\u201d in Mauritius on 29 and 30 September."
+      },
+      "content": [
+        {
+          "type": "application/xhtml+xml",
+          "language": "en",
+          "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
+          "value": "The symposium was a direct follow-up to a high-level study visit by prosecutors from Kenya, Uganda, Mauritius and South Africa to The Hague in April 2026. Representatives from Botswana and Zambia also participated, further enriching the exchange of experiences and expertise.The meeting brought together practitioners from the International Criminal Court, civil society organisations The Sentry and REDRESS, and the Swedish, Dutch and British war crimes units. Participants concluded that financial investigations can generate both lead information and evidence for the investigation and\u2026"
+        }
+      ],
+      "published": "Fri, 02 Oct 2026 14:00:00 +0200",
+      "published_parsed": [
+        2026,
+        10,
+        2,
+        12,
+        0,
+        0,
+        4,
+        275,
+        0
+      ],
+      "id": "54dd6c00-3228-4d2e-856c-b33259ad1f48",
+      "guidislink": false,
+      "tags": [
+        {
+          "term": "Genocide Prosecution Network",
+          "scheme": "Partner",
+          "label": null
+        },
+        {
+          "term": "Third countries",
+          "scheme": "Partner",
+          "label": null
+        },
+        {
+          "term": "IMPNA",
+          "scheme": "Projects",
+          "label": null
+        }
+      ]
+    },
+    {
       "title": "Drug traffickers using commercial flights halted by international coalition",
       "title_detail": {
         "type": "text/plain",
@@ -2570,71 +2695,6 @@
         {
           "term": "Europol",
           "scheme": "Partner",
-          "label": null
-        }
-      ]
-    },
-    {
-      "title": "Bringing African stakeholders together to advance accountability for core international crimes through financial investigations",
-      "title_detail": {
-        "type": "text/plain",
-        "language": "en",
-        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
-        "value": "Bringing African stakeholders together to advance accountability for core international crimes through financial investigations"
-      },
-      "links": [
-        {
-          "rel": "alternate",
-          "type": "text/html",
-          "href": "https://www.eurojust.europa.eu/news/bringing-african-stakeholders-together-advance-accountability-core-international-crimes"
-        }
-      ],
-      "link": "https://www.eurojust.europa.eu/news/bringing-african-stakeholders-together-advance-accountability-core-international-crimes",
-      "field_list_image": "https://www.eurojust.europa.eu/sites/default/files/assets/images/bringing-african-stakeholders-together-to-advance-accountability-for-core-international-crimes-through-financial-investigations.png",
-      "field_list_image_1": "Bringing African stakeholders together to advance accountability for core international crimes through financial investigations",
-      "summary": "The National Authorities Against Impunity project of the Genocide Prosecution Network and Eurojust, in collaboration with the Wayamo Foundation, organised a two-day symposium on \u201cfinancial investigations as a tool to advance accountability for core international crimes\u201d in Mauritius on 29 and 30 September.",
-      "summary_detail": {
-        "type": "text/html",
-        "language": "en",
-        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
-        "value": "The National Authorities Against Impunity project of the Genocide Prosecution Network and Eurojust, in collaboration with the Wayamo Foundation, organised a two-day symposium on \u201cfinancial investigations as a tool to advance accountability for core international crimes\u201d in Mauritius on 29 and 30 September."
-      },
-      "content": [
-        {
-          "type": "application/xhtml+xml",
-          "language": "en",
-          "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
-          "value": "The symposium was a direct follow-up to a high-level study visit by prosecutors from Kenya, Uganda, Mauritius and South Africa to The Hague in April 2026. Representatives from Botswana and Zambia also participated, further enriching the exchange of experiences and expertise.The meeting brought together practitioners from the International Criminal Court, civil society organisations The Sentry and REDRESS, and the Swedish, Dutch and British war crimes units. Participants concluded that financial investigations can generate both lead information and evidence for the investigation and\u2026"
-        }
-      ],
-      "published": "Fri, 02 Oct 2026 14:00:00 +0200",
-      "published_parsed": [
-        2026,
-        10,
-        2,
-        12,
-        0,
-        0,
-        4,
-        275,
-        0
-      ],
-      "id": "54dd6c00-3228-4d2e-856c-b33259ad1f48",
-      "guidislink": false,
-      "tags": [
-        {
-          "term": "Genocide Prosecution Network",
-          "scheme": "Partner",
-          "label": null
-        },
-        {
-          "term": "Third countries",
-          "scheme": "Partner",
-          "label": null
-        },
-        {
-          "term": "IMPNA",
-          "scheme": "Projects",
           "label": null
         }
       ]
@@ -3460,71 +3520,6 @@
         {
           "term": "WB CRIM JUST",
           "scheme": "Projects",
-          "label": null
-        }
-      ]
-    },
-    {
-      "title": "Money laundering scheme involving EUR 4.5 million exposed",
-      "title_detail": {
-        "type": "text/plain",
-        "language": "en",
-        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
-        "value": "Money laundering scheme involving EUR 4.5 million exposed"
-      },
-      "links": [
-        {
-          "rel": "alternate",
-          "type": "text/html",
-          "href": "https://www.eurojust.europa.eu/news/money-laundering-scheme-involving-eur-45-million-exposed"
-        }
-      ],
-      "link": "https://www.eurojust.europa.eu/news/money-laundering-scheme-involving-eur-45-million-exposed",
-      "field_list_image": "https://www.eurojust.europa.eu/sites/default/files/assets/images/bnanknotes.jpg",
-      "field_list_image_1": "Banknotes",
-      "summary": "The Italian and German authorities, in collaboration with Eurojust, have uncovered a money laundering scheme involving the diversion and misuse of grants and funding intended for a sports association for personal gain. During actions on 3 September, assets worth EUR 7 million were seized as a preventive measure.",
-      "summary_detail": {
-        "type": "text/html",
-        "language": "en",
-        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
-        "value": "The Italian and German authorities, in collaboration with Eurojust, have uncovered a money laundering scheme involving the diversion and misuse of grants and funding intended for a sports association for personal gain. During actions on 3 September, assets worth EUR 7 million were seized as a preventive measure."
-      },
-      "content": [
-        {
-          "type": "application/xhtml+xml",
-          "language": "en",
-          "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
-          "value": "Italian authorities are investigating three individuals involved in the money laundering, one of whom was the former legal representative of the sports association. The investigation revealed that between 2018 and 2024, this representative laundered money received from grants and funding from universities, public organisations and national sports bodies.A second fake sports association was used to misappropriate the funds. Through bank transfers and cash withdrawals, funds were diverted from the legitimate sports association. During the final months of the suspect\u2019s tenure as legal\u2026"
-        }
-      ],
-      "published": "Fri, 04 Sep 2026 14:00:00 +0200",
-      "published_parsed": [
-        2026,
-        9,
-        4,
-        12,
-        0,
-        0,
-        4,
-        247,
-        0
-      ],
-      "id": "46ea93c0-719d-4a86-baff-d7d4a02a303b",
-      "guidislink": false,
-      "tags": [
-        {
-          "term": "Money laundering",
-          "scheme": "Crime type",
-          "label": null
-        },
-        {
-          "term": "Germany",
-          "scheme": "Member State",
-          "label": null
-        },
-        {
-          "term": "Italy",
-          "scheme": "Member State",
           "label": null
         }
       ]
