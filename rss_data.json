@@ -1,6 +1,91 @@
 {
-  "timestamp": "2026-12-21 13:52:48",
+  "timestamp": "2026-12-21 23:55:43",
   "entries": [
+    {
+      "title": "Authorities combat criminal group smuggling at least 147 migrants into Europe",
+      "title_detail": {
+        "type": "text/plain",
+        "language": "en",
+        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
+        "value": "Authorities combat criminal group smuggling at least 147 migrants into Europe"
+      },
+      "links": [
+        {
+          "rel": "alternate",
+          "type": "text/html",
+          "href": "https://www.eurojust.europa.eu/news/authorities-combat-criminal-group-smuggling-least-147-migrants-europe"
+        }
+      ],
+      "link": "https://www.eurojust.europa.eu/news/authorities-combat-criminal-group-smuggling-least-147-migrants-europe",
+      "field_list_image": "https://www.eurojust.europa.eu/sites/default/files/assets/images/web-migrants-smuggling-case-hr-it-se.png",
+      "field_list_image_1": "transport van",
+      "summary": "Cooperation between Croatian, Italian and Swedish authorities led to a successful action day targeting a migrant smuggling group active across Europe. The group is suspected of illegally moving migrants from Croatia further into the European Union, earning over EUR 80 000. Four suspects were arrested who are currently detained either in Croatia or awaiting surrender to the country.",
+      "summary_detail": {
+        "type": "text/html",
+        "language": "en",
+        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
+        "value": "Cooperation between Croatian, Italian and Swedish authorities led to a successful action day targeting a migrant smuggling group active across Europe. The group is suspected of illegally moving migrants from Croatia further into the European Union, earning over EUR 80 000. Four suspects were arrested who are currently detained either in Croatia or awaiting surrender to the country."
+      },
+      "content": [
+        {
+          "type": "application/xhtml+xml",
+          "language": "en",
+          "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
+          "value": "After individuals illegally reached Croatia from Bosnia Herzegovina, the criminal group is suspected to set up a smuggling operation by organising transportation and accommodation. One of the members of the group is believed to be responsible for the securing of vehicles. Through false identities he rented cargo vans that would be used to transport the individuals further in the European Union. Another suspected member recruited drivers ad arranged their accommodation, a third suspect was responsible for directing the drivers to the agreed locations for the handover of vehicles.Their scheme\u2026"
+        }
+      ],
+      "published": "Mon, 21 Dec 2026 13:00:00 +0100",
+      "published_parsed": [
+        2026,
+        12,
+        21,
+        12,
+        0,
+        0,
+        0,
+        355,
+        0
+      ],
+      "id": "b392cc76-1600-49d3-a895-92e847c37c1f",
+      "guidislink": false,
+      "tags": [
+        {
+          "term": "Migrant smuggling",
+          "scheme": "Crime type",
+          "label": null
+        },
+        {
+          "term": "Organised crime",
+          "scheme": "Crime type",
+          "label": null
+        },
+        {
+          "term": "Seizure",
+          "scheme": "Judicial cooperation",
+          "label": null
+        },
+        {
+          "term": "Croatia",
+          "scheme": "Member State",
+          "label": null
+        },
+        {
+          "term": "Italy",
+          "scheme": "Member State",
+          "label": null
+        },
+        {
+          "term": "Sweden",
+          "scheme": "Member State",
+          "label": null
+        },
+        {
+          "term": "Europol",
+          "scheme": "Partner",
+          "label": null
+        }
+      ]
+    },
     {
       "title": "Human trafficking Network from Colombia to Europe shut down thanks to Eurojust support",
       "title_detail": {
@@ -1812,6 +1897,66 @@
       ]
     },
     {
+      "title": "Accountability for core international crimes on the agenda during visit of UN High Commissioner for Human Rights to Eurojust",
+      "title_detail": {
+        "type": "text/plain",
+        "language": "en",
+        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
+        "value": "Accountability for core international crimes on the agenda during visit of UN High Commissioner for Human Rights to Eurojust"
+      },
+      "links": [
+        {
+          "rel": "alternate",
+          "type": "text/html",
+          "href": "https://www.eurojust.europa.eu/news/accountability-core-international-crimes-agenda-during-visit-un-high-commissioner-human-rights"
+        }
+      ],
+      "link": "https://www.eurojust.europa.eu/news/accountability-core-international-crimes-agenda-during-visit-un-high-commissioner-human-rights",
+      "field_list_image": "https://www.eurojust.europa.eu/sites/default/files/assets/images/accountability-for-core-international-crimes-on-the-agenda-during-visit-of-un-high-commissioner.png",
+      "field_list_image_1": "Accountability for core international crimes on the agenda during visit of UN High Commissioner for Human Rights to Eurojust",
+      "summary": "Ensuring that those responsible for the gravest crimes are held to account was at the heart of today\u2019s visit of UN High Commissioner for Human Rights Volker T\u00fcrk to Eurojust. He met with Eurojust President Michael Schmid and the Head of the Genocide Prosecution Network Secretariat Matevz Pezdirc.",
+      "summary_detail": {
+        "type": "text/html",
+        "language": "en",
+        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
+        "value": "Ensuring that those responsible for the gravest crimes are held to account was at the heart of today\u2019s visit of UN High Commissioner for Human Rights Volker T\u00fcrk to Eurojust. He met with Eurojust President Michael Schmid and the Head of the Genocide Prosecution Network Secretariat Matevz Pezdirc."
+      },
+      "content": [
+        {
+          "type": "application/xhtml+xml",
+          "language": "en",
+          "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
+          "value": "The High Commissioner was briefed on Eurojust\u2019s role in supporting national judicial authorities across the EU and beyond in tackling serious cross-border crime. This includes the investigation and prosecution of core international crimes, particularly in the context of the war in Ukraine. Through its Core International Crimes Evidence Database (CICED), Eurojust helps national authorities preserve, analyse and share evidence across jurisdictions, identify links between investigations and build stronger cases.Also on the agenda was the existing cooperation between the UN Office of the High\u2026"
+        }
+      ],
+      "published": "Tue, 03 Nov 2026 13:00:00 +0100",
+      "published_parsed": [
+        2026,
+        11,
+        3,
+        12,
+        0,
+        0,
+        1,
+        307,
+        0
+      ],
+      "id": "1040ba1c-384e-4eaa-b893-b1955b42496a",
+      "guidislink": false,
+      "tags": [
+        {
+          "term": "Core international crimes",
+          "scheme": "Crime type",
+          "label": null
+        },
+        {
+          "term": "Genocide Prosecution Network",
+          "scheme": "Partner",
+          "label": null
+        }
+      ]
+    },
+    {
       "title": "International investment fraud scheme dismantled: seven arrests",
       "title_detail": {
         "type": "text/plain",
@@ -1902,66 +2047,6 @@
         {
           "term": "North Macedonia",
           "scheme": "Third states",
-          "label": null
-        }
-      ]
-    },
-    {
-      "title": "Accountability for core international crimes on the agenda during visit of UN High Commissioner for Human Rights to Eurojust",
-      "title_detail": {
-        "type": "text/plain",
-        "language": "en",
-        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
-        "value": "Accountability for core international crimes on the agenda during visit of UN High Commissioner for Human Rights to Eurojust"
-      },
-      "links": [
-        {
-          "rel": "alternate",
-          "type": "text/html",
-          "href": "https://www.eurojust.europa.eu/news/accountability-core-international-crimes-agenda-during-visit-un-high-commissioner-human-rights"
-        }
-      ],
-      "link": "https://www.eurojust.europa.eu/news/accountability-core-international-crimes-agenda-during-visit-un-high-commissioner-human-rights",
-      "field_list_image": "https://www.eurojust.europa.eu/sites/default/files/assets/images/accountability-for-core-international-crimes-on-the-agenda-during-visit-of-un-high-commissioner.png",
-      "field_list_image_1": "Accountability for core international crimes on the agenda during visit of UN High Commissioner for Human Rights to Eurojust",
-      "summary": "Ensuring that those responsible for the gravest crimes are held to account was at the heart of today\u2019s visit of UN High Commissioner for Human Rights Volker T\u00fcrk to Eurojust. He met with Eurojust President Michael Schmid and the Head of the Genocide Prosecution Network Secretariat Matevz Pezdirc.",
-      "summary_detail": {
-        "type": "text/html",
-        "language": "en",
-        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
-        "value": "Ensuring that those responsible for the gravest crimes are held to account was at the heart of today\u2019s visit of UN High Commissioner for Human Rights Volker T\u00fcrk to Eurojust. He met with Eurojust President Michael Schmid and the Head of the Genocide Prosecution Network Secretariat Matevz Pezdirc."
-      },
-      "content": [
-        {
-          "type": "application/xhtml+xml",
-          "language": "en",
-          "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
-          "value": "The High Commissioner was briefed on Eurojust\u2019s role in supporting national judicial authorities across the EU and beyond in tackling serious cross-border crime. This includes the investigation and prosecution of core international crimes, particularly in the context of the war in Ukraine. Through its Core International Crimes Evidence Database (CICED), Eurojust helps national authorities preserve, analyse and share evidence across jurisdictions, identify links between investigations and build stronger cases.Also on the agenda was the existing cooperation between the UN Office of the High\u2026"
-        }
-      ],
-      "published": "Tue, 03 Nov 2026 13:00:00 +0100",
-      "published_parsed": [
-        2026,
-        11,
-        3,
-        12,
-        0,
-        0,
-        1,
-        307,
-        0
-      ],
-      "id": "1040ba1c-384e-4eaa-b893-b1955b42496a",
-      "guidislink": false,
-      "tags": [
-        {
-          "term": "Core international crimes",
-          "scheme": "Crime type",
-          "label": null
-        },
-        {
-          "term": "Genocide Prosecution Network",
-          "scheme": "Partner",
           "label": null
         }
       ]
@@ -2295,71 +2380,6 @@
       ]
     },
     {
-      "title": "WBCJ and SIRIUS projects hold joint workshop on access to electronic evidence in the Western Balkans",
-      "title_detail": {
-        "type": "text/plain",
-        "language": "en",
-        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
-        "value": "WBCJ and SIRIUS projects hold joint workshop on access to electronic evidence in the Western Balkans"
-      },
-      "links": [
-        {
-          "rel": "alternate",
-          "type": "text/html",
-          "href": "https://www.eurojust.europa.eu/news/wbcj-and-sirius-projects-hold-joint-workshop-access-electronic-evidence-western-balkans"
-        }
-      ],
-      "link": "https://www.eurojust.europa.eu/news/wbcj-and-sirius-projects-hold-joint-workshop-access-electronic-evidence-western-balkans",
-      "field_list_image": "https://www.eurojust.europa.eu/sites/default/files/assets/images/budva-main.png",
-      "field_list_image_1": "westen balkans meeting on sirius",
-      "summary": "On 8-9 October 2026, the Western Balkans Criminal Justice (WBCJ) Project and the SIRIUS Project, both implemented by Eurojust, organised a workshop in Montenegro on cross-border access to electronic evidence held by service providers, bringing together prosecutors and competent authorities from the six Western Balkan partners.",
-      "summary_detail": {
-        "type": "text/html",
-        "language": "en",
-        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
-        "value": "On 8-9 October 2026, the Western Balkans Criminal Justice (WBCJ) Project and the SIRIUS Project, both implemented by Eurojust, organised a workshop in Montenegro on cross-border access to electronic evidence held by service providers, bringing together prosecutors and competent authorities from the six Western Balkan partners."
-      },
-      "content": [
-        {
-          "type": "application/xhtml+xml",
-          "language": "en",
-          "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
-          "value": "The workshop focused on the legal and operational challenges involved in accessing electronic evidence in cross-border criminal investigations. The discussions addressed the different stages of obtaining data, from identifying relevant information and preserving data to requesting its disclosure through appropriate cooperation channels.Building on the experience and resources developed by the SIRIUS Project, the workshop combined expert presentations, including from Rakuten, Japan, practical discussions and case-based exercises. Sessions covered different modalities for obtaining electronic\u2026"
-        }
-      ],
-      "published": "Mon, 12 Oct 2026 14:00:00 +0200",
-      "published_parsed": [
-        2026,
-        10,
-        12,
-        12,
-        0,
-        0,
-        0,
-        285,
-        0
-      ],
-      "id": "fe903c3a-ee51-4508-a548-e3cab6820f73",
-      "guidislink": false,
-      "tags": [
-        {
-          "term": "Third countries",
-          "scheme": "Partner",
-          "label": null
-        },
-        {
-          "term": "Sirius",
-          "scheme": "Projects",
-          "label": null
-        },
-        {
-          "term": "WB CRIM JUST",
-          "scheme": "Projects",
-          "label": null
-        }
-      ]
-    },
-    {
       "title": "OCG brought to justice in complex murder and kidnapping case supported by Eurojust",
       "title_detail": {
         "type": "text/plain",
@@ -2435,51 +2455,51 @@
       ]
     },
     {
-      "title": "Practitioners from the Western Balkans, Moldova and Ukraine join training on financial investigations and asset recovery",
+      "title": "WBCJ and SIRIUS projects hold joint workshop on access to electronic evidence in the Western Balkans",
       "title_detail": {
         "type": "text/plain",
         "language": "en",
         "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
-        "value": "Practitioners from the Western Balkans, Moldova and Ukraine join training on financial investigations and asset recovery"
+        "value": "WBCJ and SIRIUS projects hold joint workshop on access to electronic evidence in the Western Balkans"
       },
       "links": [
         {
           "rel": "alternate",
           "type": "text/html",
-          "href": "https://www.eurojust.europa.eu/news/practitioners-western-balkans-moldova-and-ukraine-join-training"
+          "href": "https://www.eurojust.europa.eu/news/wbcj-and-sirius-projects-hold-joint-workshop-access-electronic-evidence-western-balkans"
         }
       ],
-      "link": "https://www.eurojust.europa.eu/news/practitioners-western-balkans-moldova-and-ukraine-join-training",
-      "field_list_image": "https://www.eurojust.europa.eu/sites/default/files/assets/images/enm.png",
-      "field_list_image_1": "Speakers at event",
-      "summary": "From 5\u20139 October 2026, the Western Balkans Criminal Justice (WBCJ) Project at Eurojust, in cooperation with the TOPCOP and EU4FAST projects, supported the participation of prosecutors and judges from the Western Balkans in a training on financial investigations and asset recovery held at the French School of the Magistrate in Paris.",
+      "link": "https://www.eurojust.europa.eu/news/wbcj-and-sirius-projects-hold-joint-workshop-access-electronic-evidence-western-balkans",
+      "field_list_image": "https://www.eurojust.europa.eu/sites/default/files/assets/images/budva-main.png",
+      "field_list_image_1": "westen balkans meeting on sirius",
+      "summary": "On 8-9 October 2026, the Western Balkans Criminal Justice (WBCJ) Project and the SIRIUS Project, both implemented by Eurojust, organised a workshop in Montenegro on cross-border access to electronic evidence held by service providers, bringing together prosecutors and competent authorities from the six Western Balkan partners.",
       "summary_detail": {
         "type": "text/html",
         "language": "en",
         "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
-        "value": "From 5\u20139 October 2026, the Western Balkans Criminal Justice (WBCJ) Project at Eurojust, in cooperation with the TOPCOP and EU4FAST projects, supported the participation of prosecutors and judges from the Western Balkans in a training on financial investigations and asset recovery held at the French School of the Magistrate in Paris."
+        "value": "On 8-9 October 2026, the Western Balkans Criminal Justice (WBCJ) Project and the SIRIUS Project, both implemented by Eurojust, organised a workshop in Montenegro on cross-border access to electronic evidence held by service providers, bringing together prosecutors and competent authorities from the six Western Balkan partners."
       },
       "content": [
         {
           "type": "application/xhtml+xml",
           "language": "en",
           "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
-          "value": "The training, co-led by a French magistrate and an investigative journalist specialising in financial crime, brought together practitioners from the Western Balkans, Moldova and Ukraine to strengthen their practical knowledge of financial investigations, asset tracing and recovery, and international judicial cooperation in cases involving organised crime, corruption and other serious criminal offences.Through expert presentations, case studies, practical exercises and exchanges among practitioners, participants explored a wide range of topics, including financial intelligence and its judicial\u2026"
+          "value": "The workshop focused on the legal and operational challenges involved in accessing electronic evidence in cross-border criminal investigations. The discussions addressed the different stages of obtaining data, from identifying relevant information and preserving data to requesting its disclosure through appropriate cooperation channels.Building on the experience and resources developed by the SIRIUS Project, the workshop combined expert presentations, including from Rakuten, Japan, practical discussions and case-based exercises. Sessions covered different modalities for obtaining electronic\u2026"
         }
       ],
-      "published": "Fri, 09 Oct 2026 14:00:00 +0200",
+      "published": "Mon, 12 Oct 2026 14:00:00 +0200",
       "published_parsed": [
         2026,
         10,
-        9,
+        12,
         12,
         0,
         0,
-        4,
-        282,
+        0,
+        285,
         0
       ],
-      "id": "9a0387a3-bd9a-4556-9ae1-ebc9a3bc143d",
+      "id": "fe903c3a-ee51-4508-a548-e3cab6820f73",
       "guidislink": false,
       "tags": [
         {
@@ -2488,68 +2508,13 @@
           "label": null
         },
         {
-          "term": "WB CRIM JUST",
+          "term": "Sirius",
           "scheme": "Projects",
-          "label": null
-        }
-      ]
-    },
-    {
-      "title": "Eurojust focus group aims to strengthen cooperation with non-EU partners to trace and recover criminal assets",
-      "title_detail": {
-        "type": "text/plain",
-        "language": "en",
-        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
-        "value": "Eurojust focus group aims to strengthen cooperation with non-EU partners to trace and recover criminal assets"
-      },
-      "links": [
-        {
-          "rel": "alternate",
-          "type": "text/html",
-          "href": "https://www.eurojust.europa.eu/news/eurojust-focus-group-aims-strengthen-cooperation-non-eu-partners-trace-and-recover-criminal"
-        }
-      ],
-      "link": "https://www.eurojust.europa.eu/news/eurojust-focus-group-aims-strengthen-cooperation-non-eu-partners-trace-and-recover-criminal",
-      "field_list_image": "https://www.eurojust.europa.eu/sites/default/files/assets/images/money-laundering-meeting-group.png",
-      "field_list_image_1": "Focus group",
-      "summary": "From 8-9 October, Eurojust brought together 36 experts and practitioners from 34 jurisdictions for the second annual meeting of the Agency\u2019s Judicial Focus Group on Money Laundering and Asset Recovery. The event aimed to address one of the key challenges in international financial crime: making cross-border cooperation faster and more effective.",
-      "summary_detail": {
-        "type": "text/html",
-        "language": "en",
-        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
-        "value": "From 8-9 October, Eurojust brought together 36 experts and practitioners from 34 jurisdictions for the second annual meeting of the Agency\u2019s Judicial Focus Group on Money Laundering and Asset Recovery. The event aimed to address one of the key challenges in international financial crime: making cross-border cooperation faster and more effective."
-      },
-      "content": [
-        {
-          "type": "application/xhtml+xml",
-          "language": "en",
-          "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
-          "value": "Economic crime increasingly has a cross-border dimension, with criminals moving assets between countries to evade freezing and confiscation. Tracing and recovering those assets is a strategic priority of the European Union\u2019s fight against organised crime, and a major focus of Eurojust\u2019s casework.Over two days, participants examined the practical challenges that can delay or prevent cross-border judicial cooperation between EU and non-EU countries. Examples include differences in legal systems, evidential requirements, dual-criminality rules and procedural safeguards. Particular attention was\u2026"
-        }
-      ],
-      "published": "Fri, 09 Oct 2026 14:00:00 +0200",
-      "published_parsed": [
-        2026,
-        10,
-        9,
-        12,
-        0,
-        0,
-        4,
-        282,
-        0
-      ],
-      "id": "349cb88f-db6b-4391-b9fa-b92725a4741b",
-      "guidislink": false,
-      "tags": [
-        {
-          "term": "Economic crimes",
-          "scheme": "Crime type",
           "label": null
         },
         {
-          "term": "Money laundering",
-          "scheme": "Crime type",
+          "term": "WB CRIM JUST",
+          "scheme": "Projects",
           "label": null
         }
       ]
@@ -2625,6 +2590,126 @@
         {
           "term": "United Kingdom",
           "scheme": "Third states",
+          "label": null
+        }
+      ]
+    },
+    {
+      "title": "Eurojust focus group aims to strengthen cooperation with non-EU partners to trace and recover criminal assets",
+      "title_detail": {
+        "type": "text/plain",
+        "language": "en",
+        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
+        "value": "Eurojust focus group aims to strengthen cooperation with non-EU partners to trace and recover criminal assets"
+      },
+      "links": [
+        {
+          "rel": "alternate",
+          "type": "text/html",
+          "href": "https://www.eurojust.europa.eu/news/eurojust-focus-group-aims-strengthen-cooperation-non-eu-partners-trace-and-recover-criminal"
+        }
+      ],
+      "link": "https://www.eurojust.europa.eu/news/eurojust-focus-group-aims-strengthen-cooperation-non-eu-partners-trace-and-recover-criminal",
+      "field_list_image": "https://www.eurojust.europa.eu/sites/default/files/assets/images/money-laundering-meeting-group.png",
+      "field_list_image_1": "Focus group",
+      "summary": "From 8-9 October, Eurojust brought together 36 experts and practitioners from 34 jurisdictions for the second annual meeting of the Agency\u2019s Judicial Focus Group on Money Laundering and Asset Recovery. The event aimed to address one of the key challenges in international financial crime: making cross-border cooperation faster and more effective.",
+      "summary_detail": {
+        "type": "text/html",
+        "language": "en",
+        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
+        "value": "From 8-9 October, Eurojust brought together 36 experts and practitioners from 34 jurisdictions for the second annual meeting of the Agency\u2019s Judicial Focus Group on Money Laundering and Asset Recovery. The event aimed to address one of the key challenges in international financial crime: making cross-border cooperation faster and more effective."
+      },
+      "content": [
+        {
+          "type": "application/xhtml+xml",
+          "language": "en",
+          "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
+          "value": "Economic crime increasingly has a cross-border dimension, with criminals moving assets between countries to evade freezing and confiscation. Tracing and recovering those assets is a strategic priority of the European Union\u2019s fight against organised crime, and a major focus of Eurojust\u2019s casework.Over two days, participants examined the practical challenges that can delay or prevent cross-border judicial cooperation between EU and non-EU countries. Examples include differences in legal systems, evidential requirements, dual-criminality rules and procedural safeguards. Particular attention was\u2026"
+        }
+      ],
+      "published": "Fri, 09 Oct 2026 14:00:00 +0200",
+      "published_parsed": [
+        2026,
+        10,
+        9,
+        12,
+        0,
+        0,
+        4,
+        282,
+        0
+      ],
+      "id": "349cb88f-db6b-4391-b9fa-b92725a4741b",
+      "guidislink": false,
+      "tags": [
+        {
+          "term": "Economic crimes",
+          "scheme": "Crime type",
+          "label": null
+        },
+        {
+          "term": "Money laundering",
+          "scheme": "Crime type",
+          "label": null
+        }
+      ]
+    },
+    {
+      "title": "Practitioners from the Western Balkans, Moldova and Ukraine join training on financial investigations and asset recovery",
+      "title_detail": {
+        "type": "text/plain",
+        "language": "en",
+        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
+        "value": "Practitioners from the Western Balkans, Moldova and Ukraine join training on financial investigations and asset recovery"
+      },
+      "links": [
+        {
+          "rel": "alternate",
+          "type": "text/html",
+          "href": "https://www.eurojust.europa.eu/news/practitioners-western-balkans-moldova-and-ukraine-join-training"
+        }
+      ],
+      "link": "https://www.eurojust.europa.eu/news/practitioners-western-balkans-moldova-and-ukraine-join-training",
+      "field_list_image": "https://www.eurojust.europa.eu/sites/default/files/assets/images/enm.png",
+      "field_list_image_1": "Speakers at event",
+      "summary": "From 5\u20139 October 2026, the Western Balkans Criminal Justice (WBCJ) Project at Eurojust, in cooperation with the TOPCOP and EU4FAST projects, supported the participation of prosecutors and judges from the Western Balkans in a training on financial investigations and asset recovery held at the French School of the Magistrate in Paris.",
+      "summary_detail": {
+        "type": "text/html",
+        "language": "en",
+        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
+        "value": "From 5\u20139 October 2026, the Western Balkans Criminal Justice (WBCJ) Project at Eurojust, in cooperation with the TOPCOP and EU4FAST projects, supported the participation of prosecutors and judges from the Western Balkans in a training on financial investigations and asset recovery held at the French School of the Magistrate in Paris."
+      },
+      "content": [
+        {
+          "type": "application/xhtml+xml",
+          "language": "en",
+          "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
+          "value": "The training, co-led by a French magistrate and an investigative journalist specialising in financial crime, brought together practitioners from the Western Balkans, Moldova and Ukraine to strengthen their practical knowledge of financial investigations, asset tracing and recovery, and international judicial cooperation in cases involving organised crime, corruption and other serious criminal offences.Through expert presentations, case studies, practical exercises and exchanges among practitioners, participants explored a wide range of topics, including financial intelligence and its judicial\u2026"
+        }
+      ],
+      "published": "Fri, 09 Oct 2026 14:00:00 +0200",
+      "published_parsed": [
+        2026,
+        10,
+        9,
+        12,
+        0,
+        0,
+        4,
+        282,
+        0
+      ],
+      "id": "9a0387a3-bd9a-4556-9ae1-ebc9a3bc143d",
+      "guidislink": false,
+      "tags": [
+        {
+          "term": "Third countries",
+          "scheme": "Partner",
+          "label": null
+        },
+        {
+          "term": "WB CRIM JUST",
+          "scheme": "Projects",
           "label": null
         }
       ]
@@ -3475,66 +3560,6 @@
         {
           "term": "United Kingdom",
           "scheme": "Third states",
-          "label": null
-        }
-      ]
-    },
-    {
-      "title": "Serbian Prosecutor General visits Eurojust",
-      "title_detail": {
-        "type": "text/plain",
-        "language": "en",
-        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
-        "value": "Serbian Prosecutor General visits Eurojust"
-      },
-      "links": [
-        {
-          "rel": "alternate",
-          "type": "text/html",
-          "href": "https://www.eurojust.europa.eu/news/serbian-prosecutor-general-visits-eurojust"
-        }
-      ],
-      "link": "https://www.eurojust.europa.eu/news/serbian-prosecutor-general-visits-eurojust",
-      "field_list_image": "https://www.eurojust.europa.eu/sites/default/files/assets/images/serbian-prosecutor-general-visits-eurojust.png",
-      "field_list_image_1": "Serbian Prosecutor General visits Eurojust",
-      "summary": "Eurojust President Michael Schmid welcomed Zagorka Dolovac, Prosecutor General of the Republic of Serbia, for a visit supported by the WBCJ Project. The visit included meetings with several Eurojust National Desks and highlighted Serbia\u2019s growing cooperation with Eurojust, including 82 new cases between September 2025 and August 2026 and participation in nine Joint Investigation Teams.",
-      "summary_detail": {
-        "type": "text/html",
-        "language": "en",
-        "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
-        "value": "Eurojust President Michael Schmid welcomed Zagorka Dolovac, Prosecutor General of the Republic of Serbia, for a visit supported by the WBCJ Project. The visit included meetings with several Eurojust National Desks and highlighted Serbia\u2019s growing cooperation with Eurojust, including 82 new cases between September 2025 and August 2026 and participation in nine Joint Investigation Teams."
-      },
-      "content": [
-        {
-          "type": "application/xhtml+xml",
-          "language": "en",
-          "base": "https://www.eurojust.europa.eu/rss/press-releases.xml",
-          "value": "The visit was also an opportunity to reaffirm the support of Eurojust and the WBCJ Project for cross-border cases involving Serbian authorities, including several ongoing JITs with EU Member States and other countries in the region."
-        }
-      ],
-      "published": "Thu, 10 Sep 2026 14:00:00 +0200",
-      "published_parsed": [
-        2026,
-        9,
-        10,
-        12,
-        0,
-        0,
-        3,
-        253,
-        0
-      ],
-      "id": "26e28fd0-2f5f-4cba-b5f6-5cc9145721a8",
-      "guidislink": false,
-      "tags": [
-        {
-          "term": "Third countries",
-          "scheme": "Partner",
-          "label": null
-        },
-        {
-          "term": "WB CRIM JUST",
-          "scheme": "Projects",
           "label": null
         }
       ]
